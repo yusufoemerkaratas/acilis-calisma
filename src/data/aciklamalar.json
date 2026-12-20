@@ -1,0 +1,302 @@
+{
+"chapters": {
+  "italyan-c3d4": {
+    "karakter": "Sakin başlayıp sonra sertleşen klasik bir açılış. \"Giuoco Piano\" İtalyanca \"sessiz oyun\" demek. Beyaz önce yavaş yavaş hazırlanır (c3), sonra d4 ile merkezi tek hamlede açar. Sen bu açılışta merkezi kuran ve alan kazanan tarafsın. Siyah pasif kalırsa taşları sıkışır, sen de bunu taktiklerle cezalandırırsın.",
+    "plan": [
+      "c3 ile d4'ü hazırla, d4 ile merkezi aç.",
+      "Siyah merkezi bırakırsa c-piyonuyla geri al: e4 + d4 ideal merkezdir.",
+      "Rok yap, kaleyi e1'e getir, sonra e5 ya da d5 ile merkezde ilerle.",
+      "Siyah'ın atı kenara (a5) giderse onu oyun dışında tut; Siyah ...d6 ile pasifse d5 ile alan kazan."
+    ],
+    "dikkat": [
+      "Merkez açılınca e4 piyonun saldırı altında kalır; ...Nxe4 vuruşlarını hep kontrol et.",
+      "...Bb4+ şahı gelince hangi hatta olduğuna göre Nc3 ya da Bd2 ile araya gir.",
+      "f7 her zaman hedef; ama fedaları hesaplamadan yapma."
+    ]
+  },
+  "iki-at-ng5": {
+    "karakter": "Keskin, taktik ve somut bir açılış. 4.Ng5 \"aynı taşı iki kez oynama\" kuralını bozar ama f7'yi doğrudan tehdit eder ve bir piyon kazanır. Bunun bedeli, Siyah'ın hızlı gelişimi ve karşı saldırısıdır. Senin rolün önce kapan, sonra iyi savunan taraf olmak. Siyah hata yaparsa (Kızarmış Ciğer gibi) acımasızca saldır. Doğru oynarsa fazla piyonu sakin savunmayla koru.",
+    "plan": [
+      "4.Ng5 ile f7'ye at + fil ile iki kez saldır.",
+      "Siyah 5...Na5 ile doğru oynarsa fili şahla güvenli kareye taşı, piyonu tut, gelişimi tamamla.",
+      "Siyah ...Nxd5? gibi bir hata yaparsa Nxf7 ile şahı merkeze çek ve tüm taşlarla oraya yüklen.",
+      "Atın ...h6 ve ...e4 ile kovalanacağını bil; geri çekileceği kareleri önceden düşün."
+    ],
+    "dikkat": [
+      "Bu hatlarda Beyaz'ın gelişimi geride kalır; rokunu geciktirme.",
+      "Siyah'ın karşı saldırıları (Traxler'de ...Bxf2+, ana hatta h2'ye baskı) gerçek tehlikedir.",
+      "Kitaplardaki eski hamleler (9.a3 gibi) her zaman doğru değil; buradaki hatları kullan."
+    ]
+  },
+  "iki-at-siyah": {
+    "karakter": "Aktif ve kavgacı bir savunma. Siyah sakin ...Be7 yerine hemen e4'e saldırır ve Beyaz'ı karar vermeye zorlar. 4.Ng5 hattında bir piyon verirsin, bu yüzden oyun bir gambit gibi oynanır. Piyon eksiğinin karşılığı hız, açık hatlar ve aktif taşlardır. Yavaş oynarsan sadece bir piyon eksik kalırsın.",
+    "plan": [
+      "4.Ng5'e 4...d5 ve 5...Na5: Kızarmış Ciğer'den kaç, fili kovala.",
+      "Piyon eksiğiyle: ...e4 ile alan kazan, ...Bd6 ve ...Qc7 ile h2'ye baskı kur, b-hattını kullan.",
+      "4.Nc3 ve 4.O-O'a karşı ...Nxe4! çatal hilesini kullan: taşı geri alır, merkezi kurarsın.",
+      "4.d3'e karşı acele etme: sakin gelişim (...Bc5, ...d6, ...a6, ...Ba7)."
+    ],
+    "dikkat": [
+      "5...Nxd5? alışkanlıkla oynanır; Kızarmış Ciğer saldırısına kapı açar.",
+      "Piyon eksiğinde taş değişimi Beyaz'a yarar; taşlarını tahtada tut.",
+      "Sakin hatlarda (4.d3) merkezi erken açmak Beyaz'a rahat oyun verir."
+    ]
+  },
+  "albin": {
+    "karakter": "Bir gambit. Gambit, gelişim ve hücum karşılığında bilerek piyon vermek demek. Gambit oynayan taraf aktif ve agresif oynamak zorundadır, çünkü pasif kalırsa sadece bir piyon eksik kalır. Albin'de Siyah bir piyon verir ve d4'e bir \"diken\" piyon yerleştirir. Bu piyon Beyaz'ın normal gelişimini (e3, Nc3) zorlaştırır. Objektif olarak Beyaz biraz daha iyidir, ama kulüp seviyesinde rakipler sık sık tuzağa düşer.",
+    "plan": [
+      "d4 piyonunu koru ve Beyaz'ın e3 ile onu sökmesini cezalandır.",
+      "...Nc6 ve ...Nge7–g6 ile e5 piyonuna iki kez saldırıp onu geri al.",
+      "Beyaz a3–b4 ile vezir kanadında alan isterse ...a5 ile engelle.",
+      "Beyaz e3 oynarsa hemen ...Bb4+ ve Lasker tuzağını düşün."
+    ],
+    "dikkat": [
+      "Piyonu geri almak için gelişimi ihmal etme; önce taşlar, sonra piyon.",
+      "Beyaz'ın g3–Bg2 fiyanketosu uzun çaprazda b7'ye ve merkeze baskı kurar.",
+      "Lasker tuzağında sıra önemli: 5...dxe3! sonra 7...fxg1=N+ (vezir değil at)."
+    ]
+  }
+},
+"lines": {
+  "ital-govde": {
+    "fikir": "Her iki taraf da doğal gelişir: atlar merkeze, filler zayıf karelere (f7 ve f2). 4.c3 bu açılışın imzasıdır.",
+    "neden": "c3, d4 ilerleyişini destekler. d4 gelince c5'teki fil kovalanır ve merkez Beyaz'a geçer. c3 ayrıca ileride vezirin b3'e çıkıp f7 ile b7'ye baskı kurmasının yolunu açar.",
+    "dikkat": "c3, Nc3'ün karesini alır, gelişim biraz yavaşlar. Siyah ...Nf6 ile e4'e hemen saldırabilir; merkez açılırken e4 piyonuna göz kulak ol."
+  },
+  "ital-d6-bb4": {
+    "fikir": "Siyah ...d6 ile sağlam ama pasif bir duruş seçer. d4 ve cxd4 sonrası ideal merkezin olur. ...Bb4+ Nc3 Bxc3+ bxc3 ile Siyah iki filini verir, at da ...Na5 ile kenara gider.",
+    "neden": "9.Qa4+ pratik bir tuzaktır. Şah çekerek atı c6'ya geri dönmeye davet eder. a4'teki vezir c6'daki atı e8'deki şaha bağlar, sonra d5 ile bağlı at kazanılır.",
+    "dikkat": "Doğru savunma 9...c6'dır. O zaman kombinezon yoktur ve sakin oyuna (Bd3, rok, Qc2) geçersin. Rakip hata yapmazsa zorlama."
+  },
+  "ital-d6-bb4-mat": {
+    "fikir": "13...Bxc6?? ile Siyah fili alır ama c6'yı vezirine açar. Qxc6+ hem şaha hem a8'deki kaleye çatal yapar, ardından mat gelir.",
+    "neden": "g5'teki fil d8'i kontrol eder. Vezir d8'e girdiğinde fil onu korur ve Qxd8 mattır. Bg5'in amacı tam olarak budur.",
+    "dikkat": "Kombinezonun sırasına dikkat et: önce Qxc6+ çatal, sonra Qxa8+ şah, sonra Qxd8#. Her hamle şah olduğu için Siyah'ın nefes alacak zamanı yok."
+  },
+  "ital-d6-bb4-c6": {
+    "fikir": "Siyah tuzağa düşmez, ...c6 ile şahı korur. Avantaj artık taktik değil konumsaldır: güçlü merkez ve kenarda kalmış a5 atı.",
+    "neden": "Bd3 fili güvenli bir kareye çeker ve c4 karesini kontrol eder, böylece at kolayca oyuna dönemez. Qc2 vezirle fili aynı çapraza dizer ve h7'ye baskı kurar.",
+    "dikkat": "Bu hatta hızlı bir kazanç yok. Sabırla gelişimi tamamla ve Siyah'ın atı oyuna sokmasını zorlaştır."
+  },
+  "ital-d6-bb4-bd3": {
+    "fikir": "Şah çekmek yerine fili hemen güvenli kareye çekmek. Daha az tuzak, ama daha sağlam bir avantaj.",
+    "neden": "Fil d3'te hem güvende hem de şah kanadına bakar. Re1 ile e5 ilerleyişi hazırlanır. Nh4 ile at f5'e yönelir, f4 ile şah kanadı saldırısı düşünülür.",
+    "dikkat": "Merkez ve alan senin; acele edip piyonları açık bırakma. Önce taşları en iyi karelere koy, sonra ilerle."
+  },
+  "ital-d6-bb4-nf6": {
+    "fikir": "Siyah'ın en iyi savunması: ...Nf6 ile e4'e hemen baskı. Bu hatta Siyah pasif değil, sen de dikkatli oynamalısın.",
+    "neden": "8.O-O ile e4'ü doğrudan korumak yerine rok yaparsın, çünkü e4 piyonu zehirlidir (alırsa taş kaybeder; alt hatta bak). Sonra Re1 ile e4'ü korur, Bg5 ile f6'daki atı bağlarsın.",
+    "dikkat": "Siyah ...Bg4 ile f3'teki atını bağlar. Sen de Bg5 ile onun atını bağla. Bxf6 değişimi Siyah'ın şah kanadındaki piyonlarını bozar."
+  },
+  "ital-d6-bb4-nxe4": {
+    "fikir": "Siyah e4 piyonunu kapar ve ...d5 çatalıyla taşı geri aldığını sanır. Ama at kaçar ve d5 ilerleyişi c6'daki atı da kovalar.",
+    "neden": "10.Ng3 atı kurtarır; fil alınsa da sıra sendedir. 11.d5 ile at kovalanır ve Siyah sonunda net bir taş eksik kalır.",
+    "dikkat": "Ara hamleyi kaçırma: fil alındıktan sonra hemen geri almaya çalışmak yerine 11.d5 ile tempo kazan."
+  },
+  "ital-d6-bb4-bg4": {
+    "fikir": "Siyah ...Bg4 ile atı bağlar ve onu değiştirmeyi planlar.",
+    "neden": "Bağlamadan korkmadan rok yaparsın. Siyah Bxf3 ile değişirse vezirle alırsın; vezir aktifleşir, f7 ve b7'ye bakar. İki fil de sende kalır.",
+    "dikkat": "Değişimden sonra Siyah'ın açık kalan beyaz kareleri ve b7 piyonu hedeftir. Vezirin aktifliğini kullan."
+  },
+  "ital-d6-bb6": {
+    "fikir": "Siyah merkezi bırakmaz, filini b6'ya çeker ve e5'i tutmaya çalışır.",
+    "neden": "6.dxe5 merkezi açar ve d6 piyonunu sorgular. 6.d5?! ile merkezi kilitlemek Siyah'a rahat bir oyun verir; açık oyun Beyaz'ın gelişim avantajına uygundur. Doğru savunmada bile bir piyon kazanırsın.",
+    "dikkat": "Siyah'ın iki doğal geri alması (6...dxe5? ve 6...Nxe5?) birer tuzaktır; alt hatlarda nasıl cezalandırıldıklarını çalış."
+  },
+  "ital-d6-bb6-dxe5": {
+    "fikir": "Siyah piyonla geri alır ama vezirler değişince e5 korumasız kalır.",
+    "neden": "Qxd8+ ile vezirleri değiştir, at geri alır, sonra Nxe5 ile piyonu kap. Bu sırada f7 de saldırı altında.",
+    "dikkat": "Vezirler gitse de oyun bitmez: bir piyon önde, f7 baskısıyla oyunsonuna gidersin. Sakin oyna."
+  },
+  "ital-d6-bb6-nxe5": {
+    "fikir": "Siyah atla alır. Atlar değiştikten sonra Bxf7+ hilesi gelir.",
+    "neden": "Bxf7+ ile şah f7'deki fili alırsa d-hattı açılmış olur ve Qxd8 ile vezir gider. Yani fil fedası değil, bedava piyon.",
+    "dikkat": "Sıra önemli: önce Nxe5 dxe5 ile d-hattını aç, sonra Bxf7+. Şah e7'ye kaçarsa vezirleri değiş; Siyah'ın şahı merkezde kalır."
+  },
+  "ital-d6-exd4-bb6": {
+    "fikir": "Siyah şah çekmeden geri çekilir. Sağlam bir seçim; sen de ideal merkezinle sakin oynarsın.",
+    "neden": "h3, ...Bg4 bağlamasını önler. Bağlama gelirse f3'teki at d4'ü koruyamaz hâle gelebilir. Sonra normal gelişim: rok, Nc3, Re1.",
+    "dikkat": "b6'daki fil ve c6'daki at d4'e bakıyor; d4'ün korumasını unutma. İleride e5 ya da d5 ile ilerle, ama piyonları desteksiz bırakma."
+  },
+  "ital-nf6": {
+    "fikir": "Siyah'ın en sağlam cevabı. 7.Bd2 ile sade yolu seçersin. ...d5! sonrası Beyaz'ın d4'te tek (izole) bir piyonu kalır.",
+    "neden": "İzole piyonlu yapılarda Beyaz'ın taşları aktiftir: e5 karesi at için güçlü bir yerdir, açık e-hattı kaleler içindir, şah kanadında saldırı şansı vardır. Qb3 hem d5'teki ata hem b7'ye baskı yapar.",
+    "dikkat": "İzole piyon uzun vadede zayıftır ve taşlar değiştikçe Siyah'a yarar. Taş değişiminden kaçın, inisiyatifi koru. 10...Na5 Qa4+ Nc6 Qb3 ile hamle tekrarı olabileceğini bil."
+  },
+  "ital-nf6-nxe4": {
+    "fikir": "Siyah e4'ü kapar. Filler değiştikten sonra Bxf7+ ve Qb3+ ile b4'teki ata çatal gelir.",
+    "neden": "Bxf7+ şahı açığa çıkarır. Qb3+ hem şaha hem b4'teki ata saldırır ve materyali geri alırsın. Siyah ...d5 ve ...Kf6? ile devam ederse f3 ile e4'teki atı kovalarsın, Siyah'ın şahı açıkta kalır.",
+    "dikkat": "Siyah 10...Kf8 ile doğru savunursa oyun eşittir; o zaman fazla zorlamadan taşı geri al ve normal oyna."
+  },
+  "ital-qe7": {
+    "fikir": "Siyah e5'i vezirle tutar. Merkez gerilimi sürer.",
+    "neden": "d4 ile merkezi kur, filin geri çekilmesini sağla. Önce rok, sonra Re1 ile e4'ü koru. Ardından h3, Bb3 ya da a4 ile vezir kanadında alan kazan.",
+    "dikkat": "e4 piyonu ...Nf6 ile baskı altında; Re1'i unutma. Acele merkez değişimleri Siyah'ın taşlarını rahatlatır."
+  },
+  "ital-bb6": {
+    "fikir": "Siyah filini önceden b6'ya çeker; c3–d4 planına hazırlıklıdır.",
+    "neden": "d4 ile merkezi kur. Siyah ...Qe7 ile e5'i tutarsa rok yap, sonra b4 ve a4–a5 ile b6'daki fili sıkıştır.",
+    "dikkat": "Vezir kanadında piyonlar ilerlerken arkada zayıf kareler kalabilir; şah kanadını ve merkezi de gözet."
+  },
+  "ng5-govde": {
+    "fikir": "4.Ng5 ile f7'ye hem at hem fil saldırır. Siyah tek hamlede savunmak zorunda.",
+    "neden": "Bu hamle doğrudan bir piyon kazanmayı hedefler. Siyah'ın iyi cevabı 4...d5'tir; diğer cevaplar (...Nxe4?, keskin ...Bc5) alt hatlarda.",
+    "dikkat": "At g5'te uzun kalamaz; ...h6 ile kovalanır. f3 ve e4 karelerini geri dönüş yolu olarak düşün."
+  },
+  "ng5-fried": {
+    "fikir": "Kızarmış Ciğer saldırısı: Siyah 5...Nxd5? ile hata yapar, sen at feda edip şahı e6'ya çekersin.",
+    "neden": "Şah merkezde kalınca tüm taşların ona yönelir: Qf3+ ile d5'teki ata ikinci saldırı, Nc3 ile üçüncü. d5'teki at c4'teki file karşı şahı korur ve bağlıdır.",
+    "dikkat": "Bir taş eksiksin; hücumun hızını kaybedersen materyal eksikliği öne çıkar. 9.a3?? yerine 9.O-O! oyna, sonra c6 gelirse d4 ile merkezi aç."
+  },
+  "ng5-fried-a3": {
+    "fikir": "Eski kitaplarda geçen 9.a3 aslında hatadır.",
+    "neden": "b4'teki at c2'ye sıçrar: şah ve a1'deki kaleye çatal. Kale gider ve Siyah iyi duruma geçer.",
+    "dikkat": "Nb4 gördüğünde hemen c2 karesini kontrol et. Bu hamleyi asla oynama."
+  },
+  "ng5-lolli": {
+    "fikir": "Lolli Saldırısı: taş feda etmeden merkezi açar.",
+    "neden": "6.d4 e5'e ve şaha baskı yapar. Siyah piyonu alırsa c3 ile atı kovala, fili d3'e çek; Nxf7 fikri hâlâ masada.",
+    "dikkat": "Kızarmış Ciğer'den daha az riskli; ama Siyah'ın şahı rok yapmadan önce baskıyı sürdürmen gerekir."
+  },
+  "ng5-na5": {
+    "fikir": "Ana hat. Siyah doğru oynar: piyonu bırakır, karşılığında hızlı gelişim ve açık hatlar alır. Burada rol değiştirirsin: saldıran değil, savunan tarafsın.",
+    "neden": "Bb5+ fili şahla güvenli kareye taşır. Be2 ile fil geri çekilir. At ...h6 ve ...e4 ile kovalanır, merkezdeki e5 karesine yerleşir. d4 exd3 Nxd3 sonrası rok yaparsın.",
+    "dikkat": "Siyah'ın taşları aktif ve h2'ye baskı kuracak (...Bd6, ...Qc7). Fazla piyonu tutmak için savunmayı ihmal etme; gelişimi tamamlamak ilk iş."
+  },
+  "ng5-traxler": {
+    "fikir": "Traxler Karşı Saldırısı: Siyah f7'yi umursamaz ve f2'ye karşı saldırır. Çok keskin bir seçim.",
+    "neden": "5.Bxf7+ en sade cevaptır. Şahı yerinden oynatırsın, bir piyon kazanırsın ve fil d5'te merkezde güvende kalır. Uzun hesaplara girmeden avantaj.",
+    "dikkat": "Bu hatta Siyah sürekli taktik arar. Basit oyna, şahının güvenliğini düşün."
+  },
+  "ng5-traxler-nxf7": {
+    "fikir": "Keskin yol: Nxf7 ile kale ve vezire çatal, Siyah ise Bxf2+ ile karşı saldırır.",
+    "neden": "6.Kf1! doğru kaçıştır. Sonra Nxh8 ile kaleyi alırsın ve büyük materyal üstünlüğüne geçersin.",
+    "dikkat": "6.Ke2?? Nd4+ ile Siyah'a güçlü bir hücum verir. Şahı e2'ye götürme. Materyal öndeyken bile Siyah'ın saldırısına dikkat et."
+  },
+  "ng5-nxe4": {
+    "fikir": "Siyah e4 piyonunu kapar ama f7'yi savunmasız bırakır.",
+    "neden": "Bxf7+ ile şahı e7'ye zorla, sonra d4 ile merkezi aç. Şah e7'de, Siyah rok yapamıyor.",
+    "dikkat": "Amacın şahı merkezde tutmak: hatları açarak taşlarınla oraya git, Siyah'a toparlanma zamanı verme."
+  },
+  "ng5-fritz": {
+    "fikir": "Fritz Varyantı: Siyah ...Nd4 ile karmaşa yaratır.",
+    "neden": "c3 ile atı kovala, ...b5 gelince fili f1'e çek. Taşlar değişir ve sonunda Bxb5+ ile şah çekerek piyonu alırsın.",
+    "dikkat": "Bu hatta g5'teki atın savunmasız kaldığını unutma; Siyah veziriyle alabilir. Fazla taş açıkta bırakma."
+  },
+  "ng5-ulvestad": {
+    "fikir": "Ulvestad Varyantı: Siyah ...b5 ile fili saptırmaya çalışır.",
+    "neden": "Fili f1'e çek. 6.Bxb5? ile piyonu almak cazip görünür ama Siyah ...Qxd5 ile vezirini merkeze getirir ve rahatlar.",
+    "dikkat": "Kapılması kolay piyonları sorgula: bazen almamak doğru olandır. Sonra c3 ile merkezdeki atı kovala."
+  },
+  "ia-govde": {
+    "fikir": "İki At Savunması: Siyah sakin ...Be7 yerine hemen e4'e saldırır.",
+    "neden": "Beyaz'ı karar vermeye zorlarsın: e4'ü korumalı, merkezi açmalı ya da f7'ye saldırmalı. Her birine karşı hazır bir cevabın var.",
+    "dikkat": "En önemli sınav 4.Ng5. Oradaki 4...d5 5.exd5 Na5 sırasını mutlaka ezberle."
+  },
+  "ia-ng5": {
+    "fikir": "Ana hat. Bir piyon verirsin ama karşılığında hızlı gelişim, açık b-hattı ve aktif taşlar alırsın. Bu hatta gambit ruhuyla oyna.",
+    "neden": "5...Na5 fili kovalar ve Kızarmış Ciğer'den kaçar. ...h6 ve ...e4 ile Beyaz'ın atını tempo kaybettirerek kovalarsın. ...Bd6 ve ...Qc7 ile h2'ye baskı kurar, ...Bf5 ve ...Rb8 ile tüm taşları oyuna sokarsın.",
+    "dikkat": "Pasif kalırsan sadece bir piyon eksik bir oyun kalır. Taş değişiminden kaçın, inisiyatifi koru; amaç piyonu hemen geri almak değil, baskıyı sürdürmek."
+  },
+  "ia-ng5-qf3": {
+    "fikir": "Beyaz vezirle b5'teki file ve c6'ya baskı yapar.",
+    "neden": "8...Rb8! b-hattında fili sıkıştırır ve gelişime devam edersin. Beyaz fili geri çeker, sen ...Bd6 ve rok ile daha iyi gelişime sahip olursun.",
+    "dikkat": "8...cxb5 9.Qxa8 de oynanabilir ama karmaşıktır; kitabın yolu sade ve güvenli olan Rb8'dir."
+  },
+  "ia-ng5-bd3": {
+    "fikir": "Beyaz fili d3'e çeker. Sen atını merkeze ve sonra f4'e getirirsin.",
+    "neden": "...Nd5 ve ...Nf4 ile at aktif bir kareye gelir, d3'teki file saldırır ve Beyaz'ın şahına yaklaşır. ...Bd6 ile gelişim sürer.",
+    "dikkat": "Taşlarını aktif tutmak bu hattın özü. At f4'te güçlü ama korumasını unutma."
+  },
+  "ia-ng5-d3": {
+    "fikir": "Beyaz d5 piyonunu tutmaya çalışır ama gelişimi yavaşlar.",
+    "neden": "...h6 ve ...e4 ile atı kovalarsın. Beyaz e4'e baskı yaparken ...Nxc4 ile fili alır, iki fili kazanırsın. ...Bc5 ile gelişim; Siyah daha iyidir.",
+    "dikkat": "e4 piyonun ileride; onu desteklemeyi ve taşlarını hızla geliştirmeyi unutma."
+  },
+  "ia-ng5-nxd5": {
+    "fikir": "Kaçınılacak hamle: 5...Nxd5? Kızarmış Ciğer saldırısına kapı açar.",
+    "neden": "Nxf7! ile şahın merkeze çekilir ve Qf3+ ile d5'teki at hem bağlı hem saldırı altında kalır.",
+    "dikkat": "Burada doğal görünen geri alma yanlış; doğrusu 5...Na5. Bu hattı, düşmemen gereken tuzağı tanımak için çalış."
+  },
+  "ia-d3": {
+    "fikir": "Beyaz sakin bir kurulum seçer (Modern Fil Açılışı). Oyun yavaş bir manevra oyununa döner.",
+    "neden": "Sen de sakin kur: ...Bc5 ile fil f2'ye bakar, ...d6 e5'i sağlamlaştırır. ...a6 ve ...Ba7 ile filin kovalanmayacağı bir yuva hazırlarsın.",
+    "dikkat": "Sabırlı ol. Merkezi erken açmak (...d5?!) Beyaz'a rahat bir oyun verir; rok ve ...h6, ...Re8 ile kuruluşu tamamla."
+  },
+  "ia-d3-d5": {
+    "fikir": "Kaçınılacak hamle: 4...d5?! merkezi erken açar.",
+    "neden": "Değişimlerden sonra e5 piyonu zayıf kalır ve Beyaz Re1 ile ona baskı kurar. Beyaz rahat bir oyun alır.",
+    "dikkat": "Bu yapıda ...Bd6? gibi bir hamle vezirin d5'teki atı korumasını keser. Sakin hatta sakin kal."
+  },
+  "ia-d4-oo": {
+    "fikir": "Beyaz merkezi açar ve piyon karşılığında gelişim ister. Sen iki merkez piyonunu da alırsın.",
+    "neden": "...Nxe4 ile merkez piyonunu al, ...d5 ile atı koru. Beyaz fili d5'e verir ve Nc3 ile vezire saldırır. Vezir güvenli kareye (a5) gider, ...Be6 ve ...O-O-O ile şahını uzun roka götürürsün.",
+    "dikkat": "e-hattı açıktır ve şahın merkezde tehlikededir; uzun roku geciktirme. d4 piyonu güçlü bir piyondur, onu korumaya değer."
+  },
+  "ia-d4-e5": {
+    "fikir": "Beyaz e5 ile atını kovalar. Sen geri çekilmek yerine merkezde karşı vurursun.",
+    "neden": "...d5! fili kovalar, at e4'te merkezde güçlü kalır. ...Bd7 ile bağlamayı kırar, ...Bc5 ile gelişirsin; oyun eşittir.",
+    "dikkat": "Beyaz f3 ile e4'teki atı kovalayacak; atın güvenli kareye (g5) çekileceğini önceden bil."
+  },
+  "ia-nc3": {
+    "fikir": "Beyaz e4'ü atla korur gibi görünür. Ama çatal hilesiyle e4'ü bedavaya alırsın.",
+    "neden": "...Nxe4! Nxe4 d5 ile fil ve ata çatal yaparsın. Fil çekilince ...dxe4 ile taşı geri alırsın. Sonuç: merkez sende, rahat gelişim.",
+    "dikkat": "Hilenin kalbi ...d5 çatalı; hamle sırasını karıştırma."
+  },
+  "ia-oo": {
+    "fikir": "Beyaz rok yapar ve e4'ü bırakır. Sen merkez piyonunu alırsın.",
+    "neden": "...Nxe4 ile piyonu al, Re1 bağlamasına ...d5 ile atı koru. ...Bc5 ile gelişip rok yaparsın; Siyah bir piyon önde ve iyi.",
+    "dikkat": "e-hattında at bağlı; korumasını eksik bırakma. Beyaz'ın Bb5 ve d4 ile baskı kurmasına hazır ol."
+  },
+  "ia-oo-nc3": {
+    "fikir": "Beyaz atları değiştirmek ister.",
+    "neden": "...Nxc3 ile değiş. Beyaz açık hatlar alır ama sen ...f6 ile e5'i sağlamlaştırırsın ve bir piyon önde kalırsın.",
+    "dikkat": "...f6 şah kanadını biraz açar; rokunu geciktirme."
+  },
+  "albin-govde": {
+    "fikir": "Albin Karşı Gambiti: piyon verip d4'te bir \"diken\" kurarsın.",
+    "neden": "d4 piyonu Beyaz'ın e3 ve Nc3 ile normal gelişimini zorlaştırır. Beyaz e3 ile onu sökmeye çalışırsa Lasker tuzağı devreye girer.",
+    "dikkat": "Gambit oynuyorsun: aktif ve hızlı geliş, piyonu geri almak için acele etme."
+  },
+  "albin-lasker": {
+    "fikir": "Lasker tuzağı: Beyaz'ın doğal görünen 4.e3?'ü, ardından 6.Bxb4?? hatası.",
+    "neden": "...Bb4+ fili d2'ye çeker. ...dxe3! ile piyon f2'ye yönelir. Beyaz fili alırsa ...exf2+ ve ...fxg1=N+! gelir. At terfisi şah çektiği için Beyaz'ın kaleyle almaya zamanı olmaz.",
+    "dikkat": "Terfi vezire değil, ata yapılır; vezire terfi Rxg1 ile alınırdı. Beyaz 6.fxe3 ile doğru savunursa oyun eşittir."
+  },
+  "albin-lasker-rxg1": {
+    "fikir": "Beyaz 8.Rxg1 ile atı alır.",
+    "neden": "...Bg4+ şah çeker ve aynı çaprazdaki d1 vezirini kazandırır (şiş). Siyah kazanır.",
+    "dikkat": "Şah e2'deyken g4–d1 çaprazındaki şiş fikrini hep hatırla."
+  },
+  "albin-lasker-fxe3": {
+    "fikir": "Beyaz doğru savunur: tuzak çalışmaz.",
+    "neden": "...Qh4+ ile şah çek, g3 sonrası vezir e4'te merkezde durur ve e3 piyonuna baskı yapar. Oyun eşittir.",
+    "dikkat": "Tuzak çalışmadı diye panik yapma; normal gelişimle devam et."
+  },
+  "albin-main": {
+    "fikir": "Beyaz'ın en iyi kurulumu: Nf3 ve g3–Bg2 fiyanketosu. Sen modern planla e5 piyonunu geri alırsın.",
+    "neden": "...Nc6 ve ...Nge7–g6 ile e5'e iki kez saldırırsın. Piyonu geri alınca materyal eşitlenir; Beyaz biraz daha iyi ama oyun dengeli ve keskindir.",
+    "dikkat": "g2'deki fil uzun çaprazda b7'ye ve merkeze bakar. d4 piyonunu zamanla zayıflatabilir; taşlarınla destekle."
+  },
+  "albin-a3": {
+    "fikir": "Beyaz a3–b4 ile vezir kanadında alan kazanmak ister.",
+    "neden": "Aynı planı sürdür (...Nge7–g6) ve uygun anda ...a5 ile b4 piyonuna saldır.",
+    "dikkat": "Beyaz Bb2 ile d4'e baskı yapar; d4'ün korumasını gözden kaçırma."
+  },
+  "albin-nbd2": {
+    "fikir": "Beyaz atını d2 üzerinden e4 ya da b3'e götürmek ister.",
+    "neden": "...Nge7 ile planı sürdür. Beyaz a3 ile b4'ü hazırlarsa ...a5 ve ...a4 ile vezir kanadını kilitle, sonra ...Ng6.",
+    "dikkat": "Nb3 ile d4'e saldırı gelebilir; ...a4 bu kareyi de sorgular."
+  },
+  "albin-bg5": {
+    "fikir": "Beyaz fili g5'e çıkarıp e7'yi hedefler.",
+    "neden": "...Be7 ile değişim teklif et. Değişimden sonra at e7'den ...Ng6'ya giderek yine e5'i hedefler.",
+    "dikkat": "Değişimler sonrası oyun eşittir; planın değişmez: e5 piyonu."
+  },
+  "albin-a3-4": {
+    "fikir": "Beyaz hemen a3 ile b4'ü hazırlar.",
+    "neden": "...Nc6 ile geliş, ...a5 ile b4'ü engelle. Böylece Beyaz vezir kanadında alan kazanamaz.",
+    "dikkat": "Vezir kanadı kilitlendikten sonra merkezde ve e5 piyonunda oyna."
+  }
+}
+}
