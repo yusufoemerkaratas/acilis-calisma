@@ -1,0 +1,1005 @@
+{
+ "chapters": [
+  {
+   "id": "evans",
+   "title": "Beyaz: Evans Gambiti (İtalyan, 4.b4)",
+   "side": "white",
+   "summary": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5 4.b4!? ile bir piyon verip c3 ve d4 ile çok hızlı bir merkez ve saldırı kurarsın. Objektif olarak sağlam (motor kabul edilen hatta eşit görüyor), pratikte tuzaklarla dolu. Hamleler Stockfish 19 ile 18 derinlikte kontrol edildi.",
+   "ideas": [
+    "b4 piyonu c5'teki fili saptırır; Siyah alırsa c3 ve d4 tempoyla gelir.",
+    "Qb3 ile f7'ye ikinci saldırı: Bc4 + Qb3 bataryası Evans'ın kalbi.",
+    "Siyah doğal ...Nf6 oynarsa e5 ya da dxe5 ile atı kovala: merkezde açılan hat şaha gider.",
+    "Reddedilirse (4...Bb6) a4–a5 ile b6'daki fili sıkıştır.",
+    "Piyon eksiğinde acele kombinezon değil, hızlı gelişim ve rok."
+   ],
+   "mistakes": [
+    "Ana hatta 10...Na5 sonrası 11.Bd3?? oynamak: b3'teki vezir alınır. Doğrusu 11.Qc3.",
+    "Vezir ve fili hesapsız öne sürüp a5'teki atın çatallarını unutmak.",
+    "Gelişimi bitirmeden piyonu geri almaya çalışmak."
+   ]
+  },
+  {
+   "id": "traxler",
+   "title": "Siyah: Traxler Karşı Saldırısı (4.Ng5 Bc5!?)",
+   "side": "black",
+   "summary": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 Bc5!? ile f7'yi bırakıp f2'ye karşı saldırırsın. Objektif olarak riskli: motor 4...d5'i yaklaşık bir piyon daha iyi görüyor ve 5.Bxf7+ ile Beyaz +1 civarında. Ama 5.Nxf7 hattında yanlış şah hamleleri birkaç hamlede kaybettirir. Hamleler Stockfish 19 ile 18 derinlikte kontrol edildi.",
+   "ideas": [
+    "5.Nxf7'ye 5...Bxf2+! ile cevap ver: şah açığa çıkar.",
+    "6.Kxf2 Nxe4+ ve ...Qh4: vezir ve at şaha yüklenir.",
+    "Doğru savunmalar (7.Kg1, 7.Ke3) eşitliğe ya da sürekli şaha gider; yanlışlar (Ke1, Ke2, Kf1) hemen kaybettirir.",
+    "5.Bxf7+ gelirse ...Ke7, ...Qe8, ...h6 ve ...Rf8 ile f-hattında oyna.",
+    "5.d4'e 5...d5! ile merkezde karşı vur."
+   ],
+   "mistakes": [
+    "4...Bc5'i her oyunda oynamak: 5.Bxf7+ bilen rakip avantaj alır; sürpriz silahı olarak kullan.",
+    "5.Nxf7 sonrası şah hamlelerini karıştırmak: her şah karesinin cevabı farklı.",
+    "Sürekli şah varken kazanmaya zorlayıp kaybetmek."
+   ]
+  }
+ ],
+ "lines": [
+  {
+   "id": "evans-govde",
+   "chapter": "evans",
+   "title": "Gövde: 1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5 4.b4",
+   "parent": null,
+   "fromPly": 0,
+   "moves": [
+    {
+     "san": "e4",
+     "comment": "Merkezi al."
+    },
+    {
+     "san": "e5",
+     "comment": "Siyah da merkezde pay ister."
+    },
+    {
+     "san": "Nf3",
+     "comment": "e5'e saldır."
+    },
+    {
+     "san": "Nc6",
+     "comment": "e5'i korur."
+    },
+    {
+     "san": "Bc4",
+     "comment": "Fil f7'ye bakar."
+    },
+    {
+     "san": "Bc5",
+     "comment": "Giuoco Piano: fil f2'ye bakar."
+    },
+    {
+     "san": "b4",
+     "comment": "Evans Gambiti: piyonu ver, kabul edilirse c3 ve d4 tempoyla gelir. Motor 18 derinlikte eşit görüyor (4.Nc3'ten sadece 0,2 piyon geride).",
+     "nag": "!?"
+    }
+   ]
+  },
+  {
+   "id": "evans-ba5",
+   "chapter": "evans",
+   "title": "4...Bxb4 5.c3 Ba5 6.d4 d6 7.Qb3",
+   "parent": "evans-govde",
+   "fromPly": 7,
+   "moves": [
+    {
+     "san": "Bxb4",
+     "comment": "Gambit kabul edildi."
+    },
+    {
+     "san": "c3",
+     "comment": "Fili tempoyla kovala, d4'ü hazırla."
+    },
+    {
+     "san": "Ba5",
+     "comment": "En sık geri çekilme: fil b4–e1 çaprazında kalmak ister."
+    },
+    {
+     "san": "d4",
+     "comment": "Merkezi aç; hamle sırası Beyaz'da, gelişim hızlı."
+    },
+    {
+     "san": "d6",
+     "comment": "En sağlam savunma: e5'i tutar."
+    },
+    {
+     "san": "Qb3",
+     "comment": "f7'ye ikinci saldırı (motorun ilk tercihi, eşit).",
+     "nag": "!"
+    },
+    {
+     "san": "Qd7",
+     "comment": "f7'yi korur."
+    },
+    {
+     "san": "dxe5",
+     "comment": "Merkezi aç; d-hattı ve e5 baskısı."
+    },
+    {
+     "san": "Bb6",
+     "comment": "Fil iyi çapraza döner."
+    },
+    {
+     "san": "a4",
+     "comment": "a5 ile b6'daki fili sıkıştırma tehdidi."
+    },
+    {
+     "san": "Na5",
+     "comment": "Siyah vezire ve file saldırır."
+    },
+    {
+     "san": "Qa2",
+     "comment": "Vezir güvenli kareye; fil c4'te kalır. Oyun dengeli, Beyaz'ın taşları aktif."
+    }
+   ]
+  },
+  {
+   "id": "evans-ba5-exd4",
+   "chapter": "evans",
+   "title": "6...exd4 7.Qb3 Qf6 8.O-O",
+   "parent": "evans-ba5",
+   "fromPly": 11,
+   "moves": [
+    {
+     "san": "exd4",
+     "comment": "Siyah merkez piyonunu alır."
+    },
+    {
+     "san": "Qb3",
+     "comment": "Hemen f7'ye baskı (+0,2).",
+     "nag": "!"
+    },
+    {
+     "san": "Qf6",
+     "comment": "f7'yi korur."
+    },
+    {
+     "san": "O-O",
+     "comment": "Rok; d4'ü geri almak acele değil."
+    },
+    {
+     "san": "Bb6",
+     "comment": "Fil geri çekilir."
+    },
+    {
+     "san": "e5",
+     "comment": "Vezire tempo: f6'dan kovala."
+    },
+    {
+     "san": "Qg6",
+     "comment": "Vezir g6'ya."
+    },
+    {
+     "san": "cxd4",
+     "comment": "Piyonu geri al; merkez sende."
+    },
+    {
+     "san": "Na5",
+     "comment": "b3'teki vezire ve c4'teki file saldırır."
+    },
+    {
+     "san": "Qc3",
+     "comment": "Vezir hem çekilir hem a5'teki ata bakar (+0,2). 11.Bd3?? ise vezir kaybettirir (−6,7).",
+     "nag": "!"
+    }
+   ]
+  },
+  {
+   "id": "evans-ba5-nf6",
+   "chapter": "evans",
+   "title": "6...Nf6? 7.dxe5 Nxe4? 8.Qd5!",
+   "parent": "evans-ba5",
+   "fromPly": 11,
+   "trap": true,
+   "moves": [
+    {
+     "san": "Nf6",
+     "comment": "Doğal gelişim ama hatalı: e5 açılınca at kovalanır.",
+     "nag": "?"
+    },
+    {
+     "san": "dxe5",
+     "comment": "Atı kovala (+2,4).",
+     "nag": "!"
+    },
+    {
+     "san": "Nxe4",
+     "comment": "Piyonu kapar ama ağır bir hata.",
+     "nag": "?"
+    },
+    {
+     "san": "Qd5",
+     "comment": "Çifte tehdit: f7'de mat (Qxf7#) ve e4'teki at (+5,6).",
+     "nag": "!"
+    },
+    {
+     "san": "Qe7",
+     "comment": "Matı önler."
+    },
+    {
+     "san": "Qxe4",
+     "comment": "Atı al; Beyaz bir taş önde."
+    }
+   ]
+  },
+  {
+   "id": "evans-ba5-nf6-ng4",
+   "chapter": "evans",
+   "title": "7...Ng4 8.Bg5",
+   "parent": "evans-ba5-nf6",
+   "fromPly": 13,
+   "trap": true,
+   "moves": [
+    {
+     "san": "Ng4",
+     "comment": "Daha dayanıklı ama Siyah yine kötü durumda."
+    },
+    {
+     "san": "Bg5",
+     "comment": "Vezire tempo (+2,3).",
+     "nag": "!"
+    },
+    {
+     "san": "f6",
+     "comment": "Tek makul savunma. 8...Nxf2? 9.Qd5 ile daha da kötü."
+    },
+    {
+     "san": "exf6",
+     "comment": "Al; g-piyonu da açılacak."
+    },
+    {
+     "san": "gxf6",
+     "comment": "Piyonla alır; şah kanadı açık."
+    },
+    {
+     "san": "Bh4",
+     "comment": "Fil çekilir; Siyah'ın şahı açıkta, Beyaz +2,5."
+    }
+   ]
+  },
+  {
+   "id": "evans-bc5",
+   "chapter": "evans",
+   "title": "5...Bc5 6.d4 exd4 7.O-O d6 8.cxd4 Bb6 9.h3",
+   "parent": "evans-ba5",
+   "fromPly": 9,
+   "moves": [
+    {
+     "san": "Bc5",
+     "comment": "Fil eski çaprazına döner."
+    },
+    {
+     "san": "d4",
+     "comment": "Tempoyla merkezi aç."
+    },
+    {
+     "san": "exd4",
+     "comment": "Siyah alır."
+    },
+    {
+     "san": "O-O",
+     "comment": "Önce rok (+0,2); 7.cxd4 de iyi (+0,3)."
+    },
+    {
+     "san": "d6",
+     "comment": "En sağlam: e5'e dönmeden sağlamlaş."
+    },
+    {
+     "san": "cxd4",
+     "comment": "İdeal merkez: d4 + e4."
+    },
+    {
+     "san": "Bb6",
+     "comment": "Fil çekilir."
+    },
+    {
+     "san": "h3",
+     "comment": "...Bg4 bağlamasını önler (+0,4)."
+    },
+    {
+     "san": "Na5",
+     "comment": "Fili değiştirmek ister."
+    },
+    {
+     "san": "Bd3",
+     "comment": "Fili koru, şah kanadına yönelt."
+    },
+    {
+     "san": "Ne7",
+     "comment": "Siyah gelişir."
+    },
+    {
+     "san": "Nc3",
+     "comment": "Merkez ve gelişim sende; e5 ilerleyişi hazır (+0,2)."
+    }
+   ]
+  },
+  {
+   "id": "evans-bc5-nf6",
+   "chapter": "evans",
+   "title": "7...Nf6? 8.cxd4 Bb6 9.e5",
+   "parent": "evans-bc5",
+   "fromPly": 13,
+   "trap": true,
+   "moves": [
+    {
+     "san": "Nf6",
+     "comment": "Doğal ama hatalı: merkez e5 ile atı kovalar.",
+     "nag": "?"
+    },
+    {
+     "san": "cxd4",
+     "comment": "Merkezi kur (+3,8).",
+     "nag": "!"
+    },
+    {
+     "san": "Bb6",
+     "comment": "Fil çekilir."
+    },
+    {
+     "san": "e5",
+     "comment": "Atı kovala (+4,3).",
+     "nag": "!"
+    },
+    {
+     "san": "d5",
+     "comment": "Karşı vuruş: fili kovalar."
+    },
+    {
+     "san": "exf6",
+     "comment": "Atı al; Siyah filini alsa da g7 düşer (+6,1)."
+    },
+    {
+     "san": "dxc4",
+     "comment": "Fili alır."
+    },
+    {
+     "san": "Re1+",
+     "comment": "Şah ile e-hattını kullan (+6,1). 11.fxg7 önce daha da güçlü (+6,9)."
+    },
+    {
+     "san": "Be6",
+     "comment": "Araya fil."
+    },
+    {
+     "san": "fxg7",
+     "comment": "Piyonu al; Siyah kaleyi kurtarmak zorunda, şahı merkezde. Beyaz kazanıyor (+7)."
+    }
+   ]
+  },
+  {
+   "id": "evans-be7",
+   "chapter": "evans",
+   "title": "5...Be7 6.d4 Na5 7.Bd3",
+   "parent": "evans-ba5",
+   "fromPly": 9,
+   "moves": [
+    {
+     "san": "Be7",
+     "comment": "En sağlam geri çekilme (Lasker'in tercihi)."
+    },
+    {
+     "san": "d4",
+     "comment": "Merkezi aç."
+    },
+    {
+     "san": "Na5",
+     "comment": "c4'teki fili kovalar."
+    },
+    {
+     "san": "Bd3",
+     "comment": "Fil merkezde kalır (motorun ilk tercihi)."
+    },
+    {
+     "san": "d6",
+     "comment": "e5'i korur."
+    },
+    {
+     "san": "dxe5",
+     "comment": "Merkezi aç."
+    },
+    {
+     "san": "dxe5",
+     "comment": "Siyah geri alır."
+    },
+    {
+     "san": "Nxe5",
+     "comment": "Piyonu geri al: materyal eşit."
+    },
+    {
+     "san": "Nf6",
+     "comment": "Siyah gelişir."
+    },
+    {
+     "san": "O-O",
+     "comment": "Rok; açık merkez ve aktif taşlar. Oyun eşit."
+    }
+   ]
+  },
+  {
+   "id": "evans-bb6",
+   "chapter": "evans",
+   "title": "4...Bb6 (reddedilen) 5.a4 a6",
+   "parent": "evans-govde",
+   "fromPly": 7,
+   "moves": [
+    {
+     "san": "Bb6",
+     "comment": "Evans reddedildi: Siyah piyonu almaz."
+    },
+    {
+     "san": "a4",
+     "comment": "a5 ile b6'daki fili kovalama tehdidi (+0,3)."
+    },
+    {
+     "san": "a6",
+     "comment": "Filin a7'ye kaçış karesini hazırlar."
+    },
+    {
+     "san": "c3",
+     "comment": "Sağlam merkez."
+    },
+    {
+     "san": "Nf6",
+     "comment": "Gelişim."
+    },
+    {
+     "san": "d3",
+     "comment": "e4'ü koru."
+    },
+    {
+     "san": "O-O",
+     "comment": "Siyah rok yapar."
+    },
+    {
+     "san": "O-O",
+     "comment": "Rok."
+    },
+    {
+     "san": "h6",
+     "comment": "Bg5 bağlamasını önler."
+    },
+    {
+     "san": "Nbd2",
+     "comment": "Sakin İtalyan yapısı; vezir kanadında fazladan alan sende."
+    }
+   ]
+  },
+  {
+   "id": "evans-bb6-nxb4",
+   "chapter": "evans",
+   "title": "5...Nxb4? 6.a5!",
+   "parent": "evans-bb6",
+   "fromPly": 9,
+   "trap": true,
+   "moves": [
+    {
+     "san": "Nxb4",
+     "comment": "Piyonu alır ama b6'daki fil sıkışır.",
+     "nag": "?"
+    },
+    {
+     "san": "a5",
+     "comment": "Fili kovala (+1,7).",
+     "nag": "!"
+    },
+    {
+     "san": "d5",
+     "comment": "Karşı saldırı: c4'teki file."
+    },
+    {
+     "san": "axb6",
+     "comment": "Fili al."
+    },
+    {
+     "san": "dxc4",
+     "comment": "Siyah fili alır."
+    },
+    {
+     "san": "bxc7",
+     "comment": "c7'yi al; vezir d8'den alacak."
+    },
+    {
+     "san": "Qxc7",
+     "comment": "Vezir alır."
+    },
+    {
+     "san": "Ba3",
+     "comment": "b4'teki ata saldırır, Siyah'ın şahı merkezde. Beyaz önde (+1,8)."
+    }
+   ]
+  },
+  {
+   "id": "evans-nxb4",
+   "chapter": "evans",
+   "title": "4...Nxb4 5.c3",
+   "parent": "evans-govde",
+   "fromPly": 7,
+   "moves": [
+    {
+     "san": "Nxb4",
+     "comment": "Atla alır; nadir bir cevap."
+    },
+    {
+     "san": "c3",
+     "comment": "Atı tempoyla kovala (+0,3)."
+    },
+    {
+     "san": "Nc6",
+     "comment": "At geri döner."
+    },
+    {
+     "san": "d4",
+     "comment": "Merkezi aç."
+    },
+    {
+     "san": "exd4",
+     "comment": "Siyah alır."
+    },
+    {
+     "san": "cxd4",
+     "comment": "İdeal merkez."
+    },
+    {
+     "san": "Bb6",
+     "comment": "Fil çekilir."
+    },
+    {
+     "san": "O-O",
+     "comment": "Rok."
+    },
+    {
+     "san": "d6",
+     "comment": "Siyah sağlamlaşır."
+    },
+    {
+     "san": "Nc3",
+     "comment": "Normal gelişim; merkez ve gelişim avantajı piyon eksiğini karşılar."
+    }
+   ]
+  },
+  {
+   "id": "traxler-govde",
+   "chapter": "traxler",
+   "title": "Gövde: 3...Nf6 4.Ng5 Bc5!?",
+   "parent": null,
+   "fromPly": 0,
+   "moves": [
+    {
+     "san": "e4",
+     "comment": "Beyaz merkezi alır."
+    },
+    {
+     "san": "e5",
+     "comment": "Merkezde eşit pay iste."
+    },
+    {
+     "san": "Nf3",
+     "comment": "e5'e saldırır."
+    },
+    {
+     "san": "Nc6",
+     "comment": "e5'i koru."
+    },
+    {
+     "san": "Bc4",
+     "comment": "Fil f7'ye bakar."
+    },
+    {
+     "san": "Nf6",
+     "comment": "İki At Savunması: e4'e karşı saldır."
+    },
+    {
+     "san": "Ng5",
+     "comment": "f7'ye iki taşla saldırır."
+    },
+    {
+     "san": "Bc5",
+     "comment": "Traxler: f7'yi bırak, f2'ye saldır. Motor 4...d5'i yaklaşık 0,9 piyon daha iyi görüyor (+0,1'e karşı +1,0); bu bir sürpriz silahı.",
+     "nag": "!?"
+    }
+   ]
+  },
+  {
+   "id": "traxler-kg1",
+   "chapter": "traxler",
+   "title": "5.Nxf7 Bxf2+ 6.Kxf2 Nxe4+ 7.Kg1 Qh4 (sürekli şah)",
+   "parent": "traxler-govde",
+   "fromPly": 8,
+   "moves": [
+    {
+     "san": "Nxf7",
+     "comment": "Vezir ve kaleye çatal; Beyaz'ın en keskin yolu (+0,4)."
+    },
+    {
+     "san": "Bxf2+",
+     "comment": "Karşı saldırı: fil şaha fedası (eşit).",
+     "nag": "!"
+    },
+    {
+     "san": "Kxf2",
+     "comment": "Beyaz fili alır."
+    },
+    {
+     "san": "Nxe4+",
+     "comment": "At şahla merkeze; şah açıkta."
+    },
+    {
+     "san": "Kg1",
+     "comment": "Doğru savunmalardan biri."
+    },
+    {
+     "san": "Qh4",
+     "comment": "Vezir f2 ve h2'ye bakar; mat tehditleri."
+    },
+    {
+     "san": "g3",
+     "comment": "Beyaz araya piyon koyar."
+    },
+    {
+     "san": "Nxg3",
+     "comment": "At fedası: şahın önünü aç."
+    },
+    {
+     "san": "Nxh8",
+     "comment": "Beyaz kaleyi alır."
+    },
+    {
+     "san": "Nd4",
+     "comment": "Diğer at da hücuma katılır."
+    },
+    {
+     "san": "hxg3",
+     "comment": "Beyaz atı alır."
+    },
+    {
+     "san": "Qxg3+",
+     "comment": "Şah."
+    },
+    {
+     "san": "Kf1",
+     "comment": "Şah kaçar."
+    },
+    {
+     "san": "Qf4+",
+     "comment": "Sürekli şah: oyun beraberliğe gider (0,00). Beyaz kaçmaya çalışırsa hücum sürer."
+    }
+   ]
+  },
+  {
+   "id": "traxler-ke3",
+   "chapter": "traxler",
+   "title": "7.Ke3 Qh4 8.g3 Nxg3",
+   "parent": "traxler-kg1",
+   "fromPly": 12,
+   "moves": [
+    {
+     "san": "Ke3",
+     "comment": "Şah atı vurmaya gelir; diğer doğru savunma."
+    },
+    {
+     "san": "Qh4",
+     "comment": "Vezir hücuma (eşit)."
+    },
+    {
+     "san": "g3",
+     "comment": "Doğru: vezire tempo."
+    },
+    {
+     "san": "Nxg3",
+     "comment": "At fedası."
+    },
+    {
+     "san": "hxg3",
+     "comment": "Beyaz alır."
+    },
+    {
+     "san": "Qd4+",
+     "comment": "Merkezden şah."
+    },
+    {
+     "san": "Kf3",
+     "comment": "Şah f3'e."
+    },
+    {
+     "san": "O-O",
+     "comment": "Kale f-hattına, şaha karşı. Motor eşit görüyor (0,00)."
+    }
+   ]
+  },
+  {
+   "id": "traxler-ke3-rf1",
+   "chapter": "traxler",
+   "title": "7.Ke3 Qh4 8.Rf1?",
+   "parent": "traxler-ke3",
+   "fromPly": 14,
+   "trap": true,
+   "moves": [
+    {
+     "san": "Rf1",
+     "comment": "Doğal görünür ama hatalı; doğrusu 8.g3.",
+     "nag": "?"
+    },
+    {
+     "san": "Nf6",
+     "comment": "At geri çekilir, şah merkezde kalır (−4).",
+     "nag": "!"
+    },
+    {
+     "san": "d4",
+     "comment": "Beyaz merkezi kapatmaya çalışır."
+    },
+    {
+     "san": "exd4+",
+     "comment": "Şahla merkez açılır."
+    },
+    {
+     "san": "Kd2",
+     "comment": "Şah kaçar."
+    },
+    {
+     "san": "Ne4+",
+     "comment": "Tekrar şah."
+    },
+    {
+     "san": "Ke2",
+     "comment": "Şah e2'ye."
+    },
+    {
+     "san": "d5",
+     "comment": "Fili kovala; Siyah kazanıyor (−6)."
+    }
+   ]
+  },
+  {
+   "id": "traxler-kf1",
+   "chapter": "traxler",
+   "title": "7.Kf1? Qh4",
+   "parent": "traxler-kg1",
+   "fromPly": 12,
+   "trap": true,
+   "moves": [
+    {
+     "san": "Kf1",
+     "comment": "Hatalı şah hamlesi.",
+     "nag": "?"
+    },
+    {
+     "san": "Qh4",
+     "comment": "Tehdit: ...Qf2# ve ...Ng3+ (−2,9).",
+     "nag": "!"
+    },
+    {
+     "san": "Qe1",
+     "comment": "Beyaz f2'yi korur."
+    },
+    {
+     "san": "Ng3+",
+     "comment": "Şah: vezir atı almak zorunda."
+    },
+    {
+     "san": "Qxg3",
+     "comment": "Vezir alır."
+    },
+    {
+     "san": "Qxc4+",
+     "comment": "Vezir şahla c4'teki fili alır."
+    },
+    {
+     "san": "Ke1",
+     "comment": "Şah kaçar."
+    },
+    {
+     "san": "Qxf7",
+     "comment": "Atı da al: Siyah taş önde (−3)."
+    }
+   ]
+  },
+  {
+   "id": "traxler-ke1",
+   "chapter": "traxler",
+   "title": "7.Ke1?? Qh4+",
+   "parent": "traxler-kg1",
+   "fromPly": 12,
+   "trap": true,
+   "moves": [
+    {
+     "san": "Ke1",
+     "comment": "En kötü kare.",
+     "nag": "??"
+    },
+    {
+     "san": "Qh4+",
+     "comment": "Şah: 8.Kf1 Qf2# ve 8.Ke2 Qf2+ ile mat gelir (−10).",
+     "nag": "!"
+    },
+    {
+     "san": "g3",
+     "comment": "Tek araya giriş."
+    },
+    {
+     "san": "Nxg3",
+     "comment": "At fedası: h1'deki kale görünür."
+    },
+    {
+     "san": "hxg3",
+     "comment": "Beyaz alır."
+    },
+    {
+     "san": "Qxh1+",
+     "comment": "Kaleyi şahla al."
+    },
+    {
+     "san": "Bf1",
+     "comment": "Araya fil."
+    },
+    {
+     "san": "O-O",
+     "comment": "Kale f-hattına; Siyah kazanıyor (−9)."
+    }
+   ]
+  },
+  {
+   "id": "traxler-ke2",
+   "chapter": "traxler",
+   "title": "6.Ke2?? Nd4+",
+   "parent": "traxler-kg1",
+   "fromPly": 10,
+   "trap": true,
+   "moves": [
+    {
+     "san": "Ke2",
+     "comment": "Fili almadan kaçar; büyük hata.",
+     "nag": "??"
+    },
+    {
+     "san": "Nd4+",
+     "comment": "Şah: at merkeze (−3,3).",
+     "nag": "!"
+    },
+    {
+     "san": "Kxf2",
+     "comment": "Şimdi fili alır."
+    },
+    {
+     "san": "Nxe4+",
+     "comment": "Diğer at da şah çeker."
+    },
+    {
+     "san": "Kg1",
+     "comment": "Şah kaçar."
+    },
+    {
+     "san": "Qh4",
+     "comment": "Vezir ve iki at şaha yüklenir; Siyah kazanıyor (−4,6)."
+    }
+   ]
+  },
+  {
+   "id": "traxler-6kf1",
+   "chapter": "traxler",
+   "title": "6.Kf1 Qe7 7.Nxh8 d5!",
+   "parent": "traxler-kg1",
+   "fromPly": 10,
+   "moves": [
+    {
+     "san": "Kf1",
+     "comment": "Sağlam savunma: şah filden uzak durur."
+    },
+    {
+     "san": "Qe7",
+     "comment": "Vezir hücuma hazırlanır (eşit)."
+    },
+    {
+     "san": "Nxh8",
+     "comment": "Beyaz kaleyi alır."
+    },
+    {
+     "san": "d5",
+     "comment": "Merkezi aç, c4'teki file saldır (0,00).",
+     "nag": "!"
+    },
+    {
+     "san": "exd5",
+     "comment": "Beyaz alır."
+    },
+    {
+     "san": "Nd4",
+     "comment": "At merkeze; ...Bg4 ve ...Qe4 tehditleri. Siyah bir kale eksik ama karşı saldırısı yeterli (eşit)."
+    }
+   ]
+  },
+  {
+   "id": "traxler-bxf7",
+   "chapter": "traxler",
+   "title": "5.Bxf7+ Ke7 6.Bc4 (Beyaz'ın en iyisi)",
+   "parent": "traxler-govde",
+   "fromPly": 8,
+   "moves": [
+    {
+     "san": "Bxf7+",
+     "comment": "Beyaz'ın en iyisi ve en sadesi (+1,3)."
+    },
+    {
+     "san": "Ke7",
+     "comment": "Şah e7'ye; f-hattı Siyah'a açılır."
+    },
+    {
+     "san": "Bc4",
+     "comment": "Fil geri çekilir."
+    },
+    {
+     "san": "Qe8",
+     "comment": "Vezir g6 ya da h5'e yönelir; şah için yer açar."
+    },
+    {
+     "san": "Nc3",
+     "comment": "Beyaz gelişir."
+    },
+    {
+     "san": "h6",
+     "comment": "Atı kovala."
+    },
+    {
+     "san": "Nf3",
+     "comment": "At geri çekilir."
+    },
+    {
+     "san": "Rf8",
+     "comment": "Kale f-hattına."
+    },
+    {
+     "san": "O-O",
+     "comment": "Beyaz rok yapar."
+    },
+    {
+     "san": "d6",
+     "comment": "Sağlam yapı; şah e7'de ama güvende. Bir piyon eksiksin (+1,4); sabırla oyna."
+    }
+   ]
+  },
+  {
+   "id": "traxler-d4",
+   "chapter": "traxler",
+   "title": "5.d4 d5!",
+   "parent": "traxler-govde",
+   "fromPly": 8,
+   "moves": [
+    {
+     "san": "d4",
+     "comment": "Beyaz merkezi açar."
+    },
+    {
+     "san": "d5",
+     "comment": "Merkezde karşı vuruş (+0,7).",
+     "nag": "!"
+    },
+    {
+     "san": "Bxd5",
+     "comment": "Beyaz piyonu alır."
+    },
+    {
+     "san": "Nxd4",
+     "comment": "At merkeze."
+    },
+    {
+     "san": "Bxf7+",
+     "comment": "Şah."
+    },
+    {
+     "san": "Ke7",
+     "comment": "Şah e7'ye."
+    },
+    {
+     "san": "Bc4",
+     "comment": "Fil geri çekilir."
+    },
+    {
+     "san": "b5",
+     "comment": "Fili kovala, gelişime tempo kazan (+0,6)."
+    }
+   ]
+  }
+ ]
+}

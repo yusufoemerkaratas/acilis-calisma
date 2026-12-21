@@ -9,6 +9,9 @@ import { fenKey, moveNumber, type ChapterTree } from "../core/tree";
 import { href } from "../router";
 import { useSettings } from "../store/settings";
 import { ChapterCharacter, LineIdea } from "../components/Explanation";
+import { EngineLines, EvalBar } from "../components/EnginePanel";
+import { useEngine } from "../engine/useEngine";
+import { toSan } from "../engine/engine";
 import { playMoveSound } from "../audio/sounds";
 
 function isTyping(e: KeyboardEvent): boolean {
@@ -74,6 +77,7 @@ function StudyView({ tree, startNode }: { tree: ChapterTree; startNode?: string 
     up: () => kids.length && setSelected((selectedIndex - 1 + kids.length) % kids.length),
     down: () => kids.length && setSelected((selectedIndex + 1) % kids.length),
     flip: () => setOrientation((o) => (o === "white" ? "black" : "white")),
+    engine: () => settings.update({ engineOn: !settings.engineOn }),
   };
 
   useEffect(() => {
@@ -87,6 +91,7 @@ function StudyView({ tree, startNode }: { tree: ChapterTree; startNode?: string 
         Home: actions.first,
         End: actions.last,
         f: actions.flip,
+        e: actions.engine,
       };
       const fn = map[e.key];
       if (fn) {
@@ -119,12 +124,23 @@ function StudyView({ tree, startNode }: { tree: ChapterTree; startNode?: string 
     });
   }
 
+  const engineState = useEngine(pos.fen, settings.engineOn, settings.engineDepth);
+
+  /** Shows an engine line on the board as off-book moves; → steps through it. */
+  const preview = (uci: string[]) => {
+    const san = toSan(pos.fen, uci);
+    if (!san.length) return;
+    const extra = [...cursor.extra.slice(0, cursor.extraIndex), ...san];
+    setCursor({ nodeId: cursor.nodeId, extra, extraIndex: cursor.extraIndex + 1 });
+  };
+
   const ownerTitle = (lineId: string) => book.lines.get(lineId)?.title ?? "";
 
   return (
     <div className="study-layout">
       <div className="board-col">
         <div className="board-and-eval">
+          <EvalBar state={engineState} orientation={orientation} enabled={settings.engineOn} />
           <Board
             fen={pos.fen}
             orientation={orientation}
@@ -140,6 +156,7 @@ function StudyView({ tree, startNode }: { tree: ChapterTree; startNode?: string 
           <button onClick={actions.forward} title="İleri (→)">▶</button>
           <button onClick={actions.last} title="Sona (End)">»</button>
           <button onClick={actions.flip} title="Tahtayı çevir (f)">⇅</button>
+          <button onClick={actions.engine} title="Motor (e)" className={settings.engineOn ? "on" : ""}>⚙</button>
         </div>
       </div>
 
@@ -159,6 +176,14 @@ function StudyView({ tree, startNode }: { tree: ChapterTree; startNode?: string 
             <ul>{chapter.mistakes.map((t) => <li key={t}>{t}</li>)}</ul>
           </details>
         </header>
+
+        <EngineLines
+          state={engineState}
+          enabled={settings.engineOn}
+          onToggle={actions.engine}
+          onPreview={preview}
+          depthGoal={settings.engineDepth}
+        />
 
         <section className="tree-box">
           <div className="tree-toolbar">

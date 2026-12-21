@@ -4,6 +4,11 @@ import { href, useRoute } from "./router";
 import { useSettings } from "./store/settings";
 import { Home } from "./pages/Home";
 import { Study } from "./pages/Study";
+import { Drill } from "./pages/Drill";
+import { Traps } from "./pages/Traps";
+import { Review } from "./pages/Review";
+import { Analysis } from "./pages/Analysis";
+import { Settings } from "./pages/Settings";
 
 function ValidationErrors() {
   if (book.errors.length === 0) return null;
@@ -21,10 +26,6 @@ function ValidationErrors() {
   );
 }
 
-function Pending({ name, stage }: { name: string; stage: number }) {
-  return <p className="page-msg">{name} ekranı Aşama {stage}'te eklenecek.</p>;
-}
-
 export default function App() {
   const route = useRoute();
   const appTheme = useSettings((s) => s.appTheme);
@@ -39,11 +40,11 @@ export default function App() {
   switch (route.page) {
     case "home": page = <Home />; break;
     case "study": page = <Study chapterId={route.chapter} startNode={route.node} />; break;
-    case "drill": page = <Pending name="Antrenman" stage={2} />; break;
-    case "traps": page = <Pending name="Tuzak" stage={3} />; break;
-    case "review": page = <Pending name="Tekrar" stage={3} />; break;
-    case "analysis": page = <Pending name="Serbest analiz" stage={4} />; break;
-    case "settings": page = <Pending name="Ayarlar" stage={4} />; break;
+    case "drill": page = <Drill key={route.chapter + (route.line ?? "")} chapterId={route.chapter} lineId={route.line} />; break;
+    case "traps": page = <Traps key={route.chapter + (route.line ?? "")} chapterId={route.chapter} lineId={route.line} />; break;
+    case "review": page = <Review />; break;
+    case "analysis": page = <Analysis fen={route.fen} />; break;
+    case "settings": page = <Settings />; break;
   }
 
   return (

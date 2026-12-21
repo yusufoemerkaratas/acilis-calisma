@@ -12,6 +12,7 @@ export interface Settings {
   commentSeconds: number;
   appTheme: "dark" | "light";
   treeComments: boolean;
+  engineOn: boolean;
 }
 
 export const defaultSettings: Settings = {
@@ -24,6 +25,7 @@ export const defaultSettings: Settings = {
   commentSeconds: 3,
   appTheme: "dark",
   treeComments: false,
+  engineOn: true,
 };
 
 const KEY = "acilis.settings.v1";

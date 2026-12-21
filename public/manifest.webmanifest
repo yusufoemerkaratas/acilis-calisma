@@ -1,0 +1,9 @@
+{
+  "name": "Açılış Çalışma Tahtası",
+  "short_name": "Açılış",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#161512",
+  "theme_color": "#161512",
+  "icons": [{ "src": "favicon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}

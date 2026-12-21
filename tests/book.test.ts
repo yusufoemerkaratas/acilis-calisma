@@ -32,6 +32,15 @@ describe("repertuvar doğrulama", () => {
   });
 });
 
+describe("ek bölümler", () => {
+  it("Evans ve Traxler hatasız yüklenir", async () => {
+    const { book } = await import("../src/book");
+    expect(book.errors).toEqual([]);
+    expect(book.trees.get("evans")!.lines).toHaveLength(11);
+    expect(book.trees.get("traxler")!.lines).toHaveLength(10);
+  });
+});
+
 describe("ağaç", () => {
   const book = buildBook(rep);
 
@@ -73,8 +82,9 @@ describe("ağaç", () => {
 describe("açıklamalar", () => {
   it("her bölüm ve her hat için açıklama var, fazlası yok", async () => {
     const { explanations } = await import("../src/explanations");
-    expect(Object.keys(explanations.chapters).sort()).toEqual(rep.chapters.map((c) => c.id).sort());
-    expect(Object.keys(explanations.lines).sort()).toEqual(rep.lines.map((l) => l.id).sort());
+    const { repertoire } = await import("../src/book");
+    expect(Object.keys(explanations.chapters).sort()).toEqual(repertoire.chapters.map((c) => c.id).sort());
+    expect(Object.keys(explanations.lines).sort()).toEqual(repertoire.lines.map((l) => l.id).sort());
     for (const e of Object.values(explanations.lines)) {
       expect(e.fikir && e.neden && e.dikkat).toBeTruthy();
     }
