@@ -33,11 +33,12 @@ describe("repertuvar doğrulama", () => {
 });
 
 describe("ek bölümler", () => {
-  it("Evans ve Traxler hatasız yüklenir", async () => {
+  it("ek bölümler hatasız yüklenir", async () => {
     const { book } = await import("../src/book");
     expect(book.errors).toEqual([]);
-    expect(book.trees.get("evans")!.lines).toHaveLength(11);
+    expect(book.trees.get("evans")!.lines).toHaveLength(12);
     expect(book.trees.get("traxler")!.lines).toHaveLength(10);
+    for (const id of ["vienna", "scotch-gambit", "scotch", "london"]) expect(book.trees.get(id)!.lines.length).toBeGreaterThan(5);
   });
 });
 

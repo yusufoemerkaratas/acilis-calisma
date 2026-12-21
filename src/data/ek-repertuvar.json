@@ -35,6 +35,78 @@
     "5.Nxf7 sonrası şah hamlelerini karıştırmak: her şah karesinin cevabı farklı.",
     "Sürekli şah varken kazanmaya zorlayıp kaybetmek."
    ]
+  },
+  {
+   "id": "vienna",
+   "title": "Beyaz: Viyana Oyunu ve Viyana Gambiti",
+   "side": "white",
+   "summary": "1.e4 e5 2.Nc3 ile esnek başla; Siyah ...Nf6 derse 3.f4 ile Viyana Gambiti. Kulüp seviyesinde tuzaklarla dolu: ...Nc6?, ...exf4 4.e5 ve 2...Nc6 3.Bc4 Bb4 4.Qh5 hatları. Hamleler Stockfish 19 ile 18 derinlikte kontrol edildi.",
+   "ideas": [
+    "2.Nc3 ile e4'ü koru, f4 ile e5'e saldırmaya hazırlan.",
+    "3.f4 sonrası f-hattı açılır: kale ve vezir f7'ye bakar.",
+    "Siyah ...exf4 alırsa e5 ile atı kovala.",
+    "2...Nc6 3.Bc4 Bb4'e 4.Qh5! ile f7'ye çifte baskı.",
+    "Siyah ...Bc5 ile erken gelişirse Na4 ile iki fili al."
+   ],
+   "mistakes": [
+    "3.f4 d5 sonrası exd5 ile merkezi bırakmak yerine 4.fxe5'i kaçırmak.",
+    "4.Qh5 sonrası vezirin kovalanacağını unutup tempo kaybetmek.",
+    "Rok yapmadan f-hattını açmak."
+   ]
+  },
+  {
+   "id": "scotch-gambit",
+   "title": "Beyaz: İskoç Gambiti",
+   "side": "white",
+   "summary": "1.e4 e5 2.Nf3 Nc6 3.d4 exd4 4.Bc4 ile piyonu hemen geri almak yerine filini f7'ye çevirirsin. İtalyan'a çok yakın, keskin ve tuzaklı: 5.Ng5 hattı ve Max Lange Saldırısı. Hamleler Stockfish 19 ile 18 derinlikte kontrol edildi.",
+   "ideas": [
+    "4.Bc4 ile f7'yi hedefle; d4 piyonu kaçmaz.",
+    "4...Bc5'e 5.c3 ile sağlam ya da 5.Ng5 ile keskin oyna.",
+    "4...Nf6'ya 5.e5 ile atı kovala; 5.O-O ise gambit ruhu.",
+    "Max Lange'de 9.fxg7 ile kaleye saldır.",
+    "Siyah pasif ...Be7 oynarsa Nxd4 ile piyonu geri al."
+   ],
+   "mistakes": [
+    "5.Ng5 Nh6 sonrası fedaları hesaplamadan oynamak: sıra Nxf7, Bxf7+, Qh5+.",
+    "Piyon eksiğinde gelişimi bırakıp materyal kovalamak.",
+    "Max Lange'de eski 9.Ng5'i ezbere oynamak."
+   ]
+  },
+  {
+   "id": "scotch",
+   "title": "Beyaz: İskoç Oyunu",
+   "side": "white",
+   "summary": "1.e4 e5 2.Nf3 Nc6 3.d4 exd4 4.Nxd4 ile merkezi hemen açarsın. Az ezber, net planlar: Mieses (5.Nxc6, 6.e5), Steinitz'e karşı 5.Nc3 ve atları değiştiren Siyah'a karşı merkezdeki vezir. Hamleler Stockfish 19 ile 18 derinlikte kontrol edildi.",
+   "ideas": [
+    "Merkez açıktır: hızlı gelişim ve rok.",
+    "4...Nf6'ya 5.Nxc6 bxc6 6.e5: Siyah'ın atını kovala, piyon yapısını boz.",
+    "4...Bc5'e karşı f2'deki mat tehdidini (...Qf6) unutma.",
+    "4...Qh4'e 5.Nc3: piyonu ver, gelişimle şahı merkezde yakala.",
+    "4...Nxd4 5.Qxd4: vezirle merkezde kal, vezir değişiminden kaç (6.Qc4)."
+   ],
+   "mistakes": [
+    "4...Bc5 5.Nxc6 Qf6 sonrası f2'yi korumamak.",
+    "Vezir merkezdeyken Siyah'ın taşlarıyla tempo kaybetmek.",
+    "Mieses'te e5 piyonunu desteksiz bırakmak."
+   ]
+  },
+  {
+   "id": "london",
+   "title": "Beyaz: London Sistemi (Englund'a karşı dahil)",
+   "side": "white",
+   "summary": "1.d4 ve Bf4, e3, c3, Nd2, Ngf3, Bd3 ile her şeye karşı aynı kurulum. Az teori, sakin oyun. Ek olarak 1...e5 Englund Gambiti'ne karşı doğru hatlar: 4...Qb4+ tuzağında 5.Bd2 ve 6.Nc3!. Hamleler Stockfish 19 ile 18 derinlikte kontrol edildi.",
+   "ideas": [
+    "Fil önce f4'e, sonra e3: fil piyon zincirinin dışında kalır.",
+    "c3 + e3 + d4 piramidi; merkez sağlam.",
+    "...Bd6'ya Bg3 ile cevap ver; değişirse h-hattı açılır.",
+    "...c5 ve ...Qb6 ile b2'ye saldırılırsa 4.Nc3! tuzağı.",
+    "Englund'da piyonu tut, 5.Bd2 ve 6.Nc3 ile gelişimde öne geç."
+   ],
+   "mistakes": [
+    "Englund'da 6.Bc3?? Bb4! ile mat yemek.",
+    "Englund'da 5.Nbd2?? ile f4'teki fili vermek.",
+    "...Qb6'ya karşı b2'yi korumak için pasif Qc1/Qb3 oynamak (4.Nc3 daha güçlü)."
+   ]
   }
  ],
  "lines": [
@@ -1000,6 +1072,1637 @@
      "comment": "Fili kovala, gelişime tempo kazan (+0,6)."
     }
    ]
+  },
+  {
+   "id": "vienna-govde",
+   "chapter": "vienna",
+   "title": "Gövde: 1.e4 e5 2.Nc3",
+   "parent": null,
+   "fromPly": 0,
+   "moves": [
+    {
+     "san": "e4",
+     "comment": "Merkezi al."
+    },
+    {
+     "san": "e5",
+     "comment": "Siyah da merkezde pay ister."
+    },
+    {
+     "san": "Nc3",
+     "comment": "Viyana: at gelişir, f4 ile e5'e saldırı hazırlanır."
+    }
+   ]
+  },
+  {
+   "id": "vienna-gambit",
+   "chapter": "vienna",
+   "title": "2...Nf6 3.f4 d5 (Viyana Gambiti)",
+   "parent": "vienna-govde",
+   "fromPly": 3,
+   "moves": [
+    {
+     "san": "Nf6",
+     "comment": "En sık cevap: e4'e baskı."
+    },
+    {
+     "san": "f4",
+     "comment": "Viyana Gambiti: e5'e saldır, f-hattını aç (motor eşit görüyor).",
+     "nag": "!?"
+    },
+    {
+     "san": "d5",
+     "comment": "Siyah'ın en iyisi: merkezde karşı vuruş."
+    },
+    {
+     "san": "fxe5",
+     "comment": "Al; Siyah'ın atı e4'e gelecek."
+    },
+    {
+     "san": "Nxe4",
+     "comment": "At merkeze."
+    },
+    {
+     "san": "Nf3",
+     "comment": "Gelişim; e5 piyonunu destekle."
+    },
+    {
+     "san": "Be7",
+     "comment": "Siyah gelişir."
+    },
+    {
+     "san": "d4",
+     "comment": "Merkezi kur."
+    },
+    {
+     "san": "O-O",
+     "comment": "Siyah rok yapar."
+    },
+    {
+     "san": "Bd3",
+     "comment": "Fil e4'teki ata bakar; sonra rok ve f-hattında baskı (eşit)."
+    }
+   ]
+  },
+  {
+   "id": "vienna-exf4",
+   "chapter": "vienna",
+   "title": "3...exf4 4.e5",
+   "parent": "vienna-gambit",
+   "fromPly": 5,
+   "moves": [
+    {
+     "san": "exf4",
+     "comment": "Piyonu alır ama e5 ile at kovalanır (+0,6).",
+     "nag": "?!"
+    },
+    {
+     "san": "e5",
+     "comment": "Atı kovala.",
+     "nag": "!"
+    },
+    {
+     "san": "Ng8",
+     "comment": "Tek iyi kare: at başa döner."
+    },
+    {
+     "san": "Nf3",
+     "comment": "Gelişim; f4 piyonunu sonra geri alırsın."
+    },
+    {
+     "san": "d6",
+     "comment": "Siyah merkezi sorgular."
+    },
+    {
+     "san": "d4",
+     "comment": "Merkezi kur."
+    },
+    {
+     "san": "dxe5",
+     "comment": "Siyah alır."
+    },
+    {
+     "san": "Qe2",
+     "comment": "Vezir e5'e ve e-hattına baskı yapar (+0,5). 7.Bb5+ de iyi (+0,8)."
+    }
+   ]
+  },
+  {
+   "id": "vienna-exf4-nc6",
+   "chapter": "vienna",
+   "title": "3...exf4 4.e5 Nc6? 5.exf6",
+   "parent": "vienna-exf4",
+   "fromPly": 7,
+   "moves": [
+    {
+     "san": "Nc6",
+     "comment": "Doğal görünür ama atı kurtarmaz.",
+     "nag": "?"
+    },
+    {
+     "san": "exf6",
+     "comment": "Atı al (+3,7).",
+     "nag": "!"
+    },
+    {
+     "san": "Qxf6",
+     "comment": "Vezir piyonu geri alır; Siyah bir taş eksik."
+    },
+    {
+     "san": "Nf3",
+     "comment": "Gelişim; Beyaz bir taş önde (+3,5)."
+    }
+   ],
+   "trap": true
+  },
+  {
+   "id": "vienna-nc6trap",
+   "chapter": "vienna",
+   "title": "3...Nc6? 4.fxe5",
+   "parent": "vienna-gambit",
+   "fromPly": 5,
+   "moves": [
+    {
+     "san": "Nc6",
+     "comment": "Doğal gelişim ama hatalı (+1,6).",
+     "nag": "?"
+    },
+    {
+     "san": "fxe5",
+     "comment": "e5'i al.",
+     "nag": "!"
+    },
+    {
+     "san": "Nxe5",
+     "comment": "At alır."
+    },
+    {
+     "san": "d4",
+     "comment": "Atı tempoyla kovala."
+    },
+    {
+     "san": "Ng6",
+     "comment": "At çekilir."
+    },
+    {
+     "san": "e5",
+     "comment": "f6'daki atı da kovala."
+    },
+    {
+     "san": "Ng8",
+     "comment": "At başa döner."
+    },
+    {
+     "san": "Nf3",
+     "comment": "Siyah'ın atları geri sırada, merkez senin (+1,7)."
+    }
+   ],
+   "trap": true
+  },
+  {
+   "id": "vienna-d6",
+   "chapter": "vienna",
+   "title": "3...d6 4.Nf3",
+   "parent": "vienna-gambit",
+   "fromPly": 5,
+   "moves": [
+    {
+     "san": "d6",
+     "comment": "Sağlam ama pasif."
+    },
+    {
+     "san": "Nf3",
+     "comment": "Gelişim; e5'e baskı."
+    },
+    {
+     "san": "Be7",
+     "comment": "Siyah gelişir."
+    },
+    {
+     "san": "d4",
+     "comment": "Merkezi aç."
+    },
+    {
+     "san": "exd4",
+     "comment": "Siyah alır."
+    },
+    {
+     "san": "Qxd4",
+     "comment": "Vezirle al: merkezde güçlü."
+    },
+    {
+     "san": "Nc6",
+     "comment": "Vezire tempo."
+    },
+    {
+     "san": "Qc4",
+     "comment": "Vezir güvende, f7'ye bakar (+0,4). 7.Qd2 de iyi."
+    }
+   ]
+  },
+  {
+   "id": "vienna-nc6",
+   "chapter": "vienna",
+   "title": "2...Nc6 3.Bc4 Nf6 4.d3",
+   "parent": "vienna-govde",
+   "fromPly": 3,
+   "moves": [
+    {
+     "san": "Nc6",
+     "comment": "Simetrik gelişim."
+    },
+    {
+     "san": "Bc4",
+     "comment": "Fil f7'ye bakar."
+    },
+    {
+     "san": "Nf6",
+     "comment": "e4'e baskı."
+    },
+    {
+     "san": "d3",
+     "comment": "e4'ü sağlamlaştır."
+    },
+    {
+     "san": "Na5",
+     "comment": "Fili değiştirmek ister."
+    },
+    {
+     "san": "Nge2",
+     "comment": "At e2'ye: f4 ilerleyişinin yolu açık kalır."
+    },
+    {
+     "san": "Bc5",
+     "comment": "Gelişim."
+    },
+    {
+     "san": "O-O",
+     "comment": "Rok; sonra f4 ile şah kanadında oyna (eşit)."
+    }
+   ]
+  },
+  {
+   "id": "vienna-bb4",
+   "chapter": "vienna",
+   "title": "3...Bb4 4.Qh5!",
+   "parent": "vienna-nc6",
+   "fromPly": 5,
+   "moves": [
+    {
+     "san": "Bb4",
+     "comment": "Atı bağlamak ister."
+    },
+    {
+     "san": "Qh5",
+     "comment": "f7'ye ve e5'e çifte baskı (+0,9).",
+     "nag": "!"
+    },
+    {
+     "san": "Qe7",
+     "comment": "Siyah'ın en iyisi: f7'yi korur."
+    },
+    {
+     "san": "Nd5",
+     "comment": "Vezire saldır, c7'yi tehdit et."
+    },
+    {
+     "san": "Nf6",
+     "comment": "Vezire karşı saldırı."
+    },
+    {
+     "san": "Nxe7",
+     "comment": "Veziri al."
+    },
+    {
+     "san": "Nxh5",
+     "comment": "Siyah da veziri alır."
+    },
+    {
+     "san": "Nxc8",
+     "comment": "Fili al."
+    },
+    {
+     "san": "Rxc8",
+     "comment": "Kale geri alır."
+    },
+    {
+     "san": "c3",
+     "comment": "İki fil sende, Beyaz biraz önde (+0,9)."
+    }
+   ]
+  },
+  {
+   "id": "vienna-bb4-nf6",
+   "chapter": "vienna",
+   "title": "3...Bb4 4.Qh5 Nf6?? 5.Qxf7#",
+   "parent": "vienna-bb4",
+   "fromPly": 7,
+   "moves": [
+    {
+     "san": "Nf6",
+     "comment": "Vezire saldırır ama f7'yi unutur.",
+     "nag": "??"
+    },
+    {
+     "san": "Qxf7#",
+     "comment": "Mat!",
+     "nag": "!"
+    }
+   ],
+   "trap": true
+  },
+  {
+   "id": "vienna-bb4-g6",
+   "chapter": "vienna",
+   "title": "4...Qe7 5.Nd5 g6? 6.Qf3",
+   "parent": "vienna-bb4",
+   "fromPly": 9,
+   "moves": [
+    {
+     "san": "g6",
+     "comment": "Veziri kovalar ama e7'deki vezir hâlâ saldırı altında.",
+     "nag": "?"
+    },
+    {
+     "san": "Qf3",
+     "comment": "Vezir çekilir; d5'teki at e7'deki vezire saldırıyor, f7 de baskı altında (+3,5).",
+     "nag": "!"
+    }
+   ],
+   "trap": true
+  },
+  {
+   "id": "vienna-bc5",
+   "chapter": "vienna",
+   "title": "3...Bc5 4.d3",
+   "parent": "vienna-nc6",
+   "fromPly": 5,
+   "moves": [
+    {
+     "san": "Bc5",
+     "comment": "Simetri."
+    },
+    {
+     "san": "d3",
+     "comment": "Sağlam; 4.Qg4!? de oynanır."
+    },
+    {
+     "san": "Nf6",
+     "comment": "Gelişim."
+    },
+    {
+     "san": "Nf3",
+     "comment": "İtalyan'a benzer sakin yapı (+0,2)."
+    }
+   ]
+  },
+  {
+   "id": "vienna-2bc5",
+   "chapter": "vienna",
+   "title": "2...Bc5 3.Nf3 d6 4.Na4",
+   "parent": "vienna-govde",
+   "fromPly": 3,
+   "moves": [
+    {
+     "san": "Bc5",
+     "comment": "Fil erken gelişir."
+    },
+    {
+     "san": "Nf3",
+     "comment": "e5'e saldır (+0,4)."
+    },
+    {
+     "san": "d6",
+     "comment": "e5'i korur."
+    },
+    {
+     "san": "Na4",
+     "comment": "Fili hedefle: iki fili kazan."
+    },
+    {
+     "san": "Nf6",
+     "comment": "Gelişim."
+    },
+    {
+     "san": "Nxc5",
+     "comment": "Fili al."
+    },
+    {
+     "san": "dxc5",
+     "comment": "Siyah'ın piyonları ikilenir."
+    },
+    {
+     "san": "d3",
+     "comment": "İki fil sende (+0,4)."
+    }
+   ]
+  },
+  {
+   "id": "sg-govde",
+   "chapter": "scotch-gambit",
+   "title": "Gövde: 1.e4 e5 2.Nf3 Nc6 3.d4 exd4 4.Bc4",
+   "parent": null,
+   "fromPly": 0,
+   "moves": [
+    {
+     "san": "e4",
+     "comment": "Merkezi al."
+    },
+    {
+     "san": "e5",
+     "comment": "Siyah da merkezde pay ister."
+    },
+    {
+     "san": "Nf3",
+     "comment": "e5'e saldır."
+    },
+    {
+     "san": "Nc6",
+     "comment": "e5'i korur."
+    },
+    {
+     "san": "d4",
+     "comment": "Merkezi hemen aç."
+    },
+    {
+     "san": "exd4",
+     "comment": "Siyah alır."
+    },
+    {
+     "san": "Bc4",
+     "comment": "İskoç Gambiti: piyonu hemen geri almak yerine fili f7'ye çevir.",
+     "nag": "!?"
+    }
+   ]
+  },
+  {
+   "id": "sg-bc5",
+   "chapter": "scotch-gambit",
+   "title": "4...Bc5 5.c3",
+   "parent": "sg-govde",
+   "fromPly": 7,
+   "moves": [
+    {
+     "san": "Bc5",
+     "comment": "d4'ü korur."
+    },
+    {
+     "san": "c3",
+     "comment": "Piyonu geri almaya hazırlan; İtalyan'a benzer yapı."
+    },
+    {
+     "san": "Nf6",
+     "comment": "e4'e baskı."
+    },
+    {
+     "san": "e5",
+     "comment": "Atı kovala."
+    },
+    {
+     "san": "d5",
+     "comment": "Merkezde karşı vuruş."
+    },
+    {
+     "san": "Be2",
+     "comment": "Fil güvende (7.Bb5 de iyi)."
+    },
+    {
+     "san": "Ne4",
+     "comment": "At merkeze."
+    },
+    {
+     "san": "cxd4",
+     "comment": "Merkez piyonunu geri al."
+    },
+    {
+     "san": "Bb6",
+     "comment": "Fil çekilir."
+    },
+    {
+     "san": "Nc3",
+     "comment": "Gelişim; e4'teki ata baskı (eşit)."
+    }
+   ]
+  },
+  {
+   "id": "sg-ng5",
+   "chapter": "scotch-gambit",
+   "title": "4...Bc5 5.Ng5!? Nh6",
+   "parent": "sg-bc5",
+   "fromPly": 8,
+   "moves": [
+    {
+     "san": "Ng5",
+     "comment": "Keskin yol: f7'ye saldır (eşit).",
+     "nag": "!?"
+    },
+    {
+     "san": "Nh6",
+     "comment": "En iyi savunma: f7'yi korur."
+    },
+    {
+     "san": "Nxf7",
+     "comment": "Taşları fedalarla değiş."
+    },
+    {
+     "san": "Nxf7",
+     "comment": "Siyah alır."
+    },
+    {
+     "san": "Bxf7+",
+     "comment": "Şah."
+    },
+    {
+     "san": "Kxf7",
+     "comment": "Şah alır."
+    },
+    {
+     "san": "Qh5+",
+     "comment": "Çatal: şah ve c5'teki fil."
+    },
+    {
+     "san": "g6",
+     "comment": "Araya piyon."
+    },
+    {
+     "san": "Qxc5",
+     "comment": "Fili al; materyal eşit, Siyah'ın şahı açık (eşit)."
+    }
+   ]
+  },
+  {
+   "id": "sg-ng5-nf6",
+   "chapter": "scotch-gambit",
+   "title": "5.Ng5 Nf6? 6.Nxf7",
+   "parent": "sg-ng5",
+   "fromPly": 9,
+   "moves": [
+    {
+     "san": "Nf6",
+     "comment": "Doğal gelişim ama f7'yi savunmaz.",
+     "nag": "?"
+    },
+    {
+     "san": "Nxf7",
+     "comment": "Vezir ve kaleye çatal (+2,1).",
+     "nag": "!"
+    },
+    {
+     "san": "Qe7",
+     "comment": "Karşı saldırı hazırlığı."
+    },
+    {
+     "san": "Nxh8",
+     "comment": "Kaleyi al."
+    },
+    {
+     "san": "Qxe4+",
+     "comment": "Şah."
+    },
+    {
+     "san": "Kf1",
+     "comment": "Şah güvende; Beyaz bir kale önde (+2,0)."
+    }
+   ],
+   "trap": true
+  },
+  {
+   "id": "sg-nf6",
+   "chapter": "scotch-gambit",
+   "title": "4...Nf6 5.e5 d5",
+   "parent": "sg-govde",
+   "fromPly": 7,
+   "moves": [
+    {
+     "san": "Nf6",
+     "comment": "e4'e saldır."
+    },
+    {
+     "san": "e5",
+     "comment": "Atı kovala."
+    },
+    {
+     "san": "d5",
+     "comment": "Karşı vuruş.",
+     "nag": "!"
+    },
+    {
+     "san": "Bb5",
+     "comment": "c6'daki atı bağla."
+    },
+    {
+     "san": "Ne4",
+     "comment": "At merkeze."
+    },
+    {
+     "san": "Nxd4",
+     "comment": "Piyonu geri al."
+    },
+    {
+     "san": "Bc5",
+     "comment": "Gelişim."
+    },
+    {
+     "san": "Be3",
+     "comment": "d4'ü koru; eşit oyun."
+    }
+   ]
+  },
+  {
+   "id": "sg-oo",
+   "chapter": "scotch-gambit",
+   "title": "5.O-O Nxe4 6.Re1 d5 7.Bxd5",
+   "parent": "sg-nf6",
+   "fromPly": 8,
+   "moves": [
+    {
+     "san": "O-O",
+     "comment": "Gambit ruhu: e4'ü feda et."
+    },
+    {
+     "san": "Nxe4",
+     "comment": "Siyah alır."
+    },
+    {
+     "san": "Re1",
+     "comment": "Ata bağlama."
+    },
+    {
+     "san": "d5",
+     "comment": "Atı korur."
+    },
+    {
+     "san": "Bxd5",
+     "comment": "Fil fedası: vezir merkeze çekilir.",
+     "nag": "!"
+    },
+    {
+     "san": "Qxd5",
+     "comment": "Vezir alır."
+    },
+    {
+     "san": "Nc3",
+     "comment": "Vezire ve e4'teki ata saldırı."
+    },
+    {
+     "san": "Qh5",
+     "comment": "Vezir çekilir."
+    },
+    {
+     "san": "Nxe4",
+     "comment": "Taşı geri al; açık hatlar senin (eşit)."
+    }
+   ]
+  },
+  {
+   "id": "sg-maxlange",
+   "chapter": "scotch-gambit",
+   "title": "5.O-O Bc5 6.e5 (Max Lange)",
+   "parent": "sg-oo",
+   "fromPly": 9,
+   "moves": [
+    {
+     "san": "Bc5",
+     "comment": "Max Lange Saldırısı'na girer."
+    },
+    {
+     "san": "e5",
+     "comment": "Atı kovala."
+    },
+    {
+     "san": "d5",
+     "comment": "Karşı vuruş."
+    },
+    {
+     "san": "exf6",
+     "comment": "Atı al."
+    },
+    {
+     "san": "dxc4",
+     "comment": "Siyah fili alır."
+    },
+    {
+     "san": "Re1+",
+     "comment": "Şah."
+    },
+    {
+     "san": "Be6",
+     "comment": "Araya fil."
+    },
+    {
+     "san": "fxg7",
+     "comment": "g7'yi al, h8'deki kaleye saldır (+0,4). Klasik 9.Ng5'i motor daha zayıf görüyor.",
+     "nag": "!"
+    }
+   ]
+  },
+  {
+   "id": "sg-bb4",
+   "chapter": "scotch-gambit",
+   "title": "4...Bb4+ 5.c3",
+   "parent": "sg-govde",
+   "fromPly": 7,
+   "moves": [
+    {
+     "san": "Bb4+",
+     "comment": "Şah."
+    },
+    {
+     "san": "c3",
+     "comment": "Gambit: piyonu ver."
+    },
+    {
+     "san": "dxc3",
+     "comment": "Siyah alır."
+    },
+    {
+     "san": "bxc3",
+     "comment": "Merkez ve hatlar açılır (6.O-O da iyi)."
+    },
+    {
+     "san": "Ba5",
+     "comment": "Fil çekilir."
+    },
+    {
+     "san": "O-O",
+     "comment": "Rok."
+    },
+    {
+     "san": "d6",
+     "comment": "e5'i kontrol eder."
+    },
+    {
+     "san": "Qb3",
+     "comment": "f7'ye baskı (eşit)."
+    }
+   ]
+  },
+  {
+   "id": "sg-be7",
+   "chapter": "scotch-gambit",
+   "title": "4...Be7 5.Nxd4",
+   "parent": "sg-govde",
+   "fromPly": 7,
+   "moves": [
+    {
+     "san": "Be7",
+     "comment": "Pasif."
+    },
+    {
+     "san": "Nxd4",
+     "comment": "Piyonu geri al (+0,4)."
+    },
+    {
+     "san": "d6",
+     "comment": "Siyah sağlamlaşır."
+    },
+    {
+     "san": "Nxc6",
+     "comment": "Atları değiş."
+    },
+    {
+     "san": "bxc6",
+     "comment": "Siyah alır."
+    },
+    {
+     "san": "e5",
+     "comment": "Merkezi aç; Siyah'ın piyonları zayıf (+0,4)."
+    }
+   ]
+  },
+  {
+   "id": "sc-govde",
+   "chapter": "scotch",
+   "title": "Gövde: 1.e4 e5 2.Nf3 Nc6 3.d4 exd4 4.Nxd4",
+   "parent": null,
+   "fromPly": 0,
+   "moves": [
+    {
+     "san": "e4",
+     "comment": "Merkezi al."
+    },
+    {
+     "san": "e5",
+     "comment": "Siyah da merkezde pay ister."
+    },
+    {
+     "san": "Nf3",
+     "comment": "e5'e saldır."
+    },
+    {
+     "san": "Nc6",
+     "comment": "e5'i korur."
+    },
+    {
+     "san": "d4",
+     "comment": "İskoç: merkezi hemen aç."
+    },
+    {
+     "san": "exd4",
+     "comment": "Siyah alır."
+    },
+    {
+     "san": "Nxd4",
+     "comment": "Piyonu atla geri al; merkez açık."
+    }
+   ]
+  },
+  {
+   "id": "sc-nf6",
+   "chapter": "scotch",
+   "title": "4...Nf6 5.Nxc6 (Mieses)",
+   "parent": "sc-govde",
+   "fromPly": 7,
+   "moves": [
+    {
+     "san": "Nf6",
+     "comment": "e4'e saldır."
+    },
+    {
+     "san": "Nxc6",
+     "comment": "Atları değiş."
+    },
+    {
+     "san": "bxc6",
+     "comment": "Siyah alır."
+    },
+    {
+     "san": "e5",
+     "comment": "Atı kovala."
+    },
+    {
+     "san": "Qe7",
+     "comment": "Atı bağlar: e5 hedefte."
+    },
+    {
+     "san": "Qe2",
+     "comment": "e5'i koru."
+    },
+    {
+     "san": "Nd5",
+     "comment": "At merkeze."
+    },
+    {
+     "san": "c4",
+     "comment": "Atı kovala."
+    },
+    {
+     "san": "Nb6",
+     "comment": "At çekilir."
+    },
+    {
+     "san": "b3",
+     "comment": "c4'ü sağlamla; alan sende (eşit)."
+    }
+   ]
+  },
+  {
+   "id": "sc-bc5",
+   "chapter": "scotch",
+   "title": "4...Bc5 5.Nxc6 Qf6",
+   "parent": "sc-govde",
+   "fromPly": 7,
+   "moves": [
+    {
+     "san": "Bc5",
+     "comment": "d4'teki ata baskı."
+    },
+    {
+     "san": "Nxc6",
+     "comment": "Değiş (5.Be3 de iyi)."
+    },
+    {
+     "san": "Qf6",
+     "comment": "f2'ye mat tehdidi!"
+    },
+    {
+     "san": "Qf3",
+     "comment": "Matı önle, vezir değişimini teklif et."
+    },
+    {
+     "san": "dxc6",
+     "comment": "Siyah alır."
+    },
+    {
+     "san": "Nc3",
+     "comment": "Gelişim."
+    },
+    {
+     "san": "Qe7",
+     "comment": "Vezir çekilir."
+    },
+    {
+     "san": "Be3",
+     "comment": "Filleri değiştir; sağlam oyun (+0,3)."
+    }
+   ]
+  },
+  {
+   "id": "sc-qh4",
+   "chapter": "scotch",
+   "title": "4...Qh4 5.Nc3",
+   "parent": "sc-govde",
+   "fromPly": 7,
+   "moves": [
+    {
+     "san": "Qh4",
+     "comment": "Steinitz: e4'e saldırır.",
+     "nag": "?!"
+    },
+    {
+     "san": "Nc3",
+     "comment": "Piyonu feda et, geliş (+0,6).",
+     "nag": "!"
+    },
+    {
+     "san": "Bb4",
+     "comment": "Atı bağlar."
+    },
+    {
+     "san": "Be2",
+     "comment": "Gelişim."
+    },
+    {
+     "san": "Qxe4",
+     "comment": "Siyah piyonu alır."
+    },
+    {
+     "san": "Nb5",
+     "comment": "c7'yi tehdit et."
+    },
+    {
+     "san": "Bxc3+",
+     "comment": "Fil atla değişir."
+    },
+    {
+     "san": "bxc3",
+     "comment": "Piyonla al."
+    },
+    {
+     "san": "Kd8",
+     "comment": "c7'yi korur ama rok hakkı gider."
+    },
+    {
+     "san": "O-O",
+     "comment": "Rok; Siyah'ın şahı merkezde (+0,8)."
+    }
+   ]
+  },
+  {
+   "id": "sc-nxd4",
+   "chapter": "scotch",
+   "title": "4...Nxd4 5.Qxd4 Qf6 6.Qc4",
+   "parent": "sc-govde",
+   "fromPly": 7,
+   "moves": [
+    {
+     "san": "Nxd4",
+     "comment": "Atları değiştirmek veziri merkeze getirir (+0,7).",
+     "nag": "?!"
+    },
+    {
+     "san": "Qxd4",
+     "comment": "Vezir merkezde güçlü."
+    },
+    {
+     "san": "Qf6",
+     "comment": "Vezirleri değiştirmek ister."
+    },
+    {
+     "san": "Qc4",
+     "comment": "Değişimden kaç, f7'ye bak (+0,7).",
+     "nag": "!"
+    },
+    {
+     "san": "c6",
+     "comment": "d5 karesini kontrol eder."
+    },
+    {
+     "san": "Be2",
+     "comment": "Gelişim."
+    },
+    {
+     "san": "Bd6",
+     "comment": "Gelişim."
+    },
+    {
+     "san": "Nc3",
+     "comment": "Gelişim ve alan sende (+0,5)."
+    }
+   ]
+  },
+  {
+   "id": "sc-bb4",
+   "chapter": "scotch",
+   "title": "4...Bb4+ 5.c3",
+   "parent": "sc-govde",
+   "fromPly": 7,
+   "moves": [
+    {
+     "san": "Bb4+",
+     "comment": "Şah."
+    },
+    {
+     "san": "c3",
+     "comment": "Fili kovala."
+    },
+    {
+     "san": "Bc5",
+     "comment": "Fil c5'e."
+    },
+    {
+     "san": "Nxc6",
+     "comment": "Değiş (6.Be3 daha güçlü, +0,6)."
+    },
+    {
+     "san": "bxc6",
+     "comment": "Siyah alır."
+    },
+    {
+     "san": "Nd2",
+     "comment": "Gelişim."
+    },
+    {
+     "san": "Nf6",
+     "comment": "Gelişim."
+    },
+    {
+     "san": "b4",
+     "comment": "Fili kovala, alan kazan (+0,4)."
+    }
+   ]
+  },
+  {
+   "id": "lon-govde",
+   "chapter": "london",
+   "title": "Gövde: 1.d4",
+   "parent": null,
+   "fromPly": 0,
+   "moves": [
+    {
+     "san": "d4",
+     "comment": "Merkezi al. London kurulumu: Bf4, e3, c3, Nd2, Ngf3, Bd3."
+    }
+   ]
+  },
+  {
+   "id": "lon-d5",
+   "chapter": "london",
+   "title": "1...d5 2.Bf4 Nf6 3.e3 e6",
+   "parent": "lon-govde",
+   "fromPly": 1,
+   "moves": [
+    {
+     "san": "d5",
+     "comment": "Simetrik merkez."
+    },
+    {
+     "san": "Bf4",
+     "comment": "Fil piyon zincirinin dışına: London'ın imzası."
+    },
+    {
+     "san": "Nf6",
+     "comment": "Gelişim."
+    },
+    {
+     "san": "e3",
+     "comment": "Fili destekle."
+    },
+    {
+     "san": "e6",
+     "comment": "Sağlam."
+    },
+    {
+     "san": "Nd2",
+     "comment": "c3 ve Ngf3 için yer aç."
+    },
+    {
+     "san": "Bd6",
+     "comment": "Filleri değiştirmek ister."
+    },
+    {
+     "san": "Bg3",
+     "comment": "Fili koru; değişirse h-hattı açılır."
+    },
+    {
+     "san": "O-O",
+     "comment": "Rok."
+    },
+    {
+     "san": "Ngf3",
+     "comment": "Gelişim."
+    },
+    {
+     "san": "b6",
+     "comment": "Fiyanketo hazırlığı."
+    },
+    {
+     "san": "c3",
+     "comment": "Piramit: d4 sağlam."
+    },
+    {
+     "san": "Bb7",
+     "comment": "Fil uzun çaprazda."
+    },
+    {
+     "san": "Bd3",
+     "comment": "Klasik London: rok ve Ne5 planı (eşit)."
+    }
+   ]
+  },
+  {
+   "id": "lon-c5",
+   "chapter": "london",
+   "title": "2...c5 3.e3 Nc6",
+   "parent": "lon-d5",
+   "fromPly": 3,
+   "moves": [
+    {
+     "san": "c5",
+     "comment": "Merkeze karşı vuruş."
+    },
+    {
+     "san": "e3",
+     "comment": "Sağlam."
+    },
+    {
+     "san": "Nc6",
+     "comment": "Gelişim."
+    },
+    {
+     "san": "Nf3",
+     "comment": "Gelişim."
+    },
+    {
+     "san": "Nf6",
+     "comment": "Gelişim."
+    },
+    {
+     "san": "Nbd2",
+     "comment": "Bf4'ü destekle."
+    },
+    {
+     "san": "e6",
+     "comment": "Sağlam."
+    },
+    {
+     "san": "c3",
+     "comment": "Piramit: d4'ü tut (+0,2)."
+    }
+   ]
+  },
+  {
+   "id": "lon-qb6",
+   "chapter": "london",
+   "title": "2...c5 3.e3 Qb6 4.Nc3!",
+   "parent": "lon-c5",
+   "fromPly": 5,
+   "moves": [
+    {
+     "san": "Qb6",
+     "comment": "b2'ye saldırır."
+    },
+    {
+     "san": "Nc3",
+     "comment": "b2'yi korumak yerine tuzak kur (+0,8).",
+     "nag": "!"
+    },
+    {
+     "san": "e6",
+     "comment": "Siyah sağlamlaşır."
+    },
+    {
+     "san": "Nb5",
+     "comment": "c7'yi tehdit et."
+    },
+    {
+     "san": "Na6",
+     "comment": "c7'yi korur."
+    },
+    {
+     "san": "c3",
+     "comment": "Atı destekle."
+    },
+    {
+     "san": "Nf6",
+     "comment": "Gelişim."
+    },
+    {
+     "san": "a4",
+     "comment": "Vezir kanadında alan (+0,6)."
+    }
+   ]
+  },
+  {
+   "id": "lon-qxb2",
+   "chapter": "london",
+   "title": "3...Qb6 4.Nc3 Qxb2? 5.Nxd5!",
+   "parent": "lon-qb6",
+   "fromPly": 7,
+   "moves": [
+    {
+     "san": "Qxb2",
+     "comment": "Piyonu kapar ama vezir oyun dışına çıkar.",
+     "nag": "?"
+    },
+    {
+     "san": "Nxd5",
+     "comment": "d5'i al: Nc7+ tehdidi (+6,7).",
+     "nag": "!"
+    },
+    {
+     "san": "cxd4",
+     "comment": "Siyah merkezi açar."
+    },
+    {
+     "san": "Rb1",
+     "comment": "Veziri kovala."
+    },
+    {
+     "san": "Qxa2",
+     "comment": "Vezir kaçar."
+    },
+    {
+     "san": "Bb5+",
+     "comment": "Şah."
+    },
+    {
+     "san": "Nd7",
+     "comment": "Araya at."
+    },
+    {
+     "san": "Nc7+",
+     "comment": "Çatal: şah ve a8'deki kale (+7)."
+    }
+   ],
+   "trap": true
+  },
+  {
+   "id": "lon-nf6c5",
+   "chapter": "london",
+   "title": "2...Nf6 3.e3 c5 4.c3",
+   "parent": "lon-d5",
+   "fromPly": 5,
+   "moves": [
+    {
+     "san": "c5",
+     "comment": "Merkeze karşı vuruş."
+    },
+    {
+     "san": "c3",
+     "comment": "Piramit."
+    },
+    {
+     "san": "Nc6",
+     "comment": "Gelişim."
+    },
+    {
+     "san": "Nd2",
+     "comment": "Gelişim."
+    },
+    {
+     "san": "e6",
+     "comment": "Sağlam."
+    },
+    {
+     "san": "Ngf3",
+     "comment": "Gelişim."
+    },
+    {
+     "san": "Bd6",
+     "comment": "Filleri değiştirmek ister."
+    },
+    {
+     "san": "Bg3",
+     "comment": "Fili koru."
+    },
+    {
+     "san": "O-O",
+     "comment": "Rok."
+    },
+    {
+     "san": "Bd3",
+     "comment": "Klasik London (+0,3)."
+    }
+   ]
+  },
+  {
+   "id": "lon-nf6",
+   "chapter": "london",
+   "title": "1...Nf6 2.Bf4 e6",
+   "parent": "lon-govde",
+   "fromPly": 1,
+   "moves": [
+    {
+     "san": "Nf6",
+     "comment": "Esnek gelişim."
+    },
+    {
+     "san": "Bf4",
+     "comment": "Aynı kurulum: Bf4."
+    },
+    {
+     "san": "e6",
+     "comment": "Sağlam."
+    },
+    {
+     "san": "e3",
+     "comment": "Fili destekle."
+    },
+    {
+     "san": "c5",
+     "comment": "Merkeze karşı vuruş."
+    },
+    {
+     "san": "c3",
+     "comment": "Piramit."
+    },
+    {
+     "san": "d5",
+     "comment": "Merkez."
+    },
+    {
+     "san": "Nd2",
+     "comment": "Gelişim."
+    },
+    {
+     "san": "Nc6",
+     "comment": "Gelişim."
+    },
+    {
+     "san": "Ngf3",
+     "comment": "Gelişim."
+    },
+    {
+     "san": "Bd6",
+     "comment": "Filleri değiştirmek ister."
+    },
+    {
+     "san": "Bg3",
+     "comment": "Fili koru."
+    },
+    {
+     "san": "O-O",
+     "comment": "Rok."
+    },
+    {
+     "san": "Bd3",
+     "comment": "Klasik London (+0,2)."
+    }
+   ]
+  },
+  {
+   "id": "lon-kid",
+   "chapter": "london",
+   "title": "1...Nf6 2.Bf4 g6",
+   "parent": "lon-nf6",
+   "fromPly": 3,
+   "moves": [
+    {
+     "san": "g6",
+     "comment": "Kral Hint kurulumu."
+    },
+    {
+     "san": "e3",
+     "comment": "Sağlam."
+    },
+    {
+     "san": "Bg7",
+     "comment": "Fiyanketo."
+    },
+    {
+     "san": "Nf3",
+     "comment": "Gelişim."
+    },
+    {
+     "san": "d6",
+     "comment": "Esnek."
+    },
+    {
+     "san": "h3",
+     "comment": "Filin geri çekileceği h2 karesini hazırla; ...Nh5'e karşı."
+    },
+    {
+     "san": "O-O",
+     "comment": "Rok."
+    },
+    {
+     "san": "Be2",
+     "comment": "Sağlam kurulum (+0,2)."
+    }
+   ]
+  },
+  {
+   "id": "lon-englund",
+   "chapter": "london",
+   "title": "1...e5 (Englund Gambiti) 2.dxe5 Nc6 3.Nf3 Qe7",
+   "parent": "lon-govde",
+   "fromPly": 1,
+   "moves": [
+    {
+     "san": "e5",
+     "comment": "Englund Gambiti: objektif olarak kötü (+1,4).",
+     "nag": "?!"
+    },
+    {
+     "san": "dxe5",
+     "comment": "Al."
+    },
+    {
+     "san": "Nc6",
+     "comment": "e5'e saldır."
+    },
+    {
+     "san": "Nf3",
+     "comment": "Piyonu koru."
+    },
+    {
+     "san": "Qe7",
+     "comment": "Tuzak hazırlığı: ...Qb4+."
+    },
+    {
+     "san": "Bf4",
+     "comment": "Piyonu koru (4.Bg5 de aynı derecede iyi)."
+    },
+    {
+     "san": "Qb4+",
+     "comment": "Çifte saldırı: şah ve b2."
+    },
+    {
+     "san": "Bd2",
+     "comment": "Doğru araya giriş; 5.Nbd2?? Qxf4.",
+     "nag": "!"
+    },
+    {
+     "san": "Qxb2",
+     "comment": "Piyonu alır; 5...Qe7 daha iyiydi.",
+     "nag": "?"
+    },
+    {
+     "san": "Nc3",
+     "comment": "Tuzaktan kaç: 6.Bc3?? Bb4! kaybettirir (+2,7).",
+     "nag": "!"
+    },
+    {
+     "san": "Bb4",
+     "comment": "Atı bağlar."
+    },
+    {
+     "san": "Rb1",
+     "comment": "Veziri kovala."
+    },
+    {
+     "san": "Qa3",
+     "comment": "Vezir çekilir."
+    },
+    {
+     "san": "Nd5",
+     "comment": "Fil ve c7'ye saldırı."
+    },
+    {
+     "san": "Bxd2+",
+     "comment": "Fil değişir."
+    },
+    {
+     "san": "Qxd2",
+     "comment": "Gelişim farkı büyük; Beyaz +3."
+    }
+   ]
+  },
+  {
+   "id": "lon-englund-qa3",
+   "chapter": "london",
+   "title": "6.Nc3 Qa3? 7.Nb5!",
+   "parent": "lon-englund",
+   "fromPly": 11,
+   "moves": [
+    {
+     "san": "Qa3",
+     "comment": "Vezir a3'e: c7 korumasız kalır.",
+     "nag": "?"
+    },
+    {
+     "san": "Nb5",
+     "comment": "Vezire ve c7'ye saldır (+6,9).",
+     "nag": "!"
+    },
+    {
+     "san": "Qc5",
+     "comment": "Vezir kaçar."
+    },
+    {
+     "san": "Nxc7+",
+     "comment": "Çatal: şah ve a8'deki kale."
+    },
+    {
+     "san": "Kd8",
+     "comment": "Şah kaçar."
+    },
+    {
+     "san": "Nxa8",
+     "comment": "Kaleyi al; Beyaz kazanıyor."
+    }
+   ],
+   "trap": true
+  },
+  {
+   "id": "lon-englund-bc3",
+   "chapter": "london",
+   "title": "6.Bc3?? Bb4! (kaçınılacak)",
+   "parent": "lon-englund",
+   "fromPly": 10,
+   "moves": [
+    {
+     "san": "Bc3",
+     "comment": "Veziri kovalıyor gibi görünür ama hata.",
+     "nag": "??"
+    },
+    {
+     "san": "Bb4",
+     "comment": "Bağlama: c3'teki fil d2 karesini savunamaz.",
+     "nag": "!"
+    },
+    {
+     "san": "Qd2",
+     "comment": "Araya vezir."
+    },
+    {
+     "san": "Bxc3",
+     "comment": "Fil alır."
+    },
+    {
+     "san": "Qxc3",
+     "comment": "Vezir alır."
+    },
+    {
+     "san": "Qc1#",
+     "comment": "Mat. Bu yüzden 6.Nc3 oyna."
+    }
+   ],
+   "avoid": true
+  },
+  {
+   "id": "lon-englund-nbd2",
+   "chapter": "london",
+   "title": "5.Nbd2?? Qxf4 (kaçınılacak)",
+   "parent": "lon-englund",
+   "fromPly": 8,
+   "moves": [
+    {
+     "san": "Nbd2",
+     "comment": "Fil korumasız kalır.",
+     "nag": "??"
+    },
+    {
+     "san": "Qxf4",
+     "comment": "Fil gider (−6)."
+    }
+   ],
+   "avoid": true
+  },
+  {
+   "id": "evans-bc5-dxc3",
+   "chapter": "evans",
+   "title": "7.O-O dxc3? 8.Bxf7+!",
+   "parent": "evans-bc5",
+   "fromPly": 13,
+   "moves": [
+    {
+     "san": "dxc3",
+     "comment": "Açgözlü: ikinci piyonu da alır (+1,3).",
+     "nag": "?"
+    },
+    {
+     "san": "Bxf7+",
+     "comment": "Şahı yerinden oynat.",
+     "nag": "!"
+    },
+    {
+     "san": "Kxf7",
+     "comment": "Şah alır."
+    },
+    {
+     "san": "Qd5+",
+     "comment": "Çatal: şah ve c5'teki fil."
+    },
+    {
+     "san": "Kf8",
+     "comment": "Şah kaçar."
+    },
+    {
+     "san": "Qxc5+",
+     "comment": "Fili al."
+    },
+    {
+     "san": "d6",
+     "comment": "Araya piyon."
+    },
+    {
+     "san": "Qxc3",
+     "comment": "Piyonu da geri al; Siyah'ın şahı rok yapamaz (+1,5)."
+    }
+   ],
+   "trap": true
   }
  ]
 }

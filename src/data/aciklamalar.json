@@ -84,6 +84,62 @@
     "5.Bxf7+ hattında saldırı yok, sabırlı savunma gerekir.",
     "Bu açılışı sık oynamak, rakiplerin hazırlanmasını kolaylaştırır; sürpriz silahı olarak kullan."
    ]
+  },
+  "vienna": {
+   "karakter": "Esnek ve saldırgan. 2.Nc3 önce sakin görünür, ama asıl fikir f4 ile e5'e saldırıp f-hattını açmaktır; bu, eski Kral Gambiti'nin daha güvenli bir versiyonudur. Rakipler Viyana'yı genelde az bilir ve doğal hamlelerle (...Nc6, ...exf4) zor duruma düşer.",
+   "plan": [
+    "2.Nc3 ve Siyah ...Nf6 derse 3.f4.",
+    "Merkezi e5 ve d4 ile kur, f-hattını kaleyle kullan.",
+    "2...Nc6'ya 3.Bc4 ile İtalyan benzeri gelişim; ...Bb4'e 4.Qh5!",
+    "Rok yap, sonra f4–f5 ile şah kanadında oyna."
+   ],
+   "dikkat": [
+    "f4 sonrası kendi şahın da açılır; roku geciktirme.",
+    "Vezir erken çıkınca (Qh5) kovalanacağını hesapla.",
+    "Siyah ...d5 ile doğru oynarsa oyun eşittir; sabırlı ol."
+   ]
+  },
+  "scotch-gambit": {
+   "karakter": "Bir gambit, ama çok riskli değil. Piyonu hemen geri almak yerine filini f7'ye çevirip gelişimde öne geçersin. İtalyan oynadığın için tanıdık yapılar çıkar; fark, merkezin daha erken açılması ve oyunun daha keskin olması. Siyah'ın birçok doğal hamlesi (5.Ng5 hattında ...Nf6) hemen kaybettirir.",
+   "plan": [
+    "3.d4 exd4 4.Bc4: f7'ye bak.",
+    "4...Bc5'e 5.c3 ile merkez ya da 5.Ng5 ile f7'ye saldırı.",
+    "4...Nf6'ya 5.e5 ile tempo ya da 5.O-O ile gambit.",
+    "d4 piyonunu uygun anda geri al; önce gelişim."
+   ],
+   "dikkat": [
+    "5.Ng5 hattında fedaların sırası önemli; ezberle.",
+    "Max Lange'de oyun çok keskin; şahın da açık olabilir.",
+    "Siyah doğru oynarsa oyun eşittir."
+   ]
+  },
+  "scotch": {
+   "karakter": "Açık ve net. Merkez dördüncü hamlede açılır, taşlar hızla gelişir. Ezber az, planlar anlaşılır; bu yüzden her seviyede iyi bir silah. Kasparov ve Carlsen gibi oyuncular da kullanmıştır. Tuzaktan çok sağlam, aktif bir oyun verir.",
+   "plan": [
+    "4.Nxd4 ile piyonu geri al, merkezde güçlü dur.",
+    "Mieses: 5.Nxc6 bxc6 6.e5 ile Siyah'ın atını kovala.",
+    "Hızlı rok, kaleler merkez hatlarına.",
+    "Siyah vezirini erken çıkarırsa (...Qh4, ...Qf6) gelişimle tempo kazan."
+   ],
+   "dikkat": [
+    "...Bc5 ve ...Qf6 ile f2'ye mat tehditleri gelir.",
+    "Merkezdeki at d4'te saldırı altında olabilir; korumasını unutma.",
+    "Vezir merkezdeyken Siyah'ın taşları ona tempoyla saldırır."
+   ]
+  },
+  "london": {
+   "karakter": "Sakin, sistem açılışı. Hemen her savunmaya karşı aynı kurulumu (Bf4, e3, c3, Nd2, Ngf3, Bd3) kurarsın; ezber az, planlar tekrar eder. Keskin taktikten çok sağlam yapı ve orta oyun anlayışı ister. Englund Gambiti (1...e5) gibi şüpheli cevaplara karşı ise doğru hatları bilmek büyük avantaj verir.",
+   "plan": [
+    "d4, Bf4, e3, c3 ile piramit kur.",
+    "Nd2 ve Ngf3 ile geliş, Bd3 ve rok.",
+    "Uygun anda Ne5 ile merkeze otur.",
+    "...c5 ve ...Qb6 ile b2'ye gelinirse 4.Nc3!"
+   ],
+   "dikkat": [
+    "Fil f4'te kalırsa ...Nh5 ve ...Bd6 ile değişim istenir; Bg3 ve h3 hazırla.",
+    "Englund'da tuzaklara dikkat: 5.Nbd2?? ve 6.Bc3?? kaybettirir.",
+    "Sakin açılış, ama pasif oynama: orta oyunda plan gerekir."
+   ]
   }
  },
  "lines": {
@@ -431,6 +487,206 @@
    "fikir": "Beyaz merkezi açar; sen ...d5 ile karşı vurursun.",
    "neden": "...d5 filin önünü keser; ...Nxd4 ile at merkeze gelir, ...b5 ile fil kovalanır ve gelişime tempo kazanırsın.",
    "dikkat": "Şahın e7'de kalır; ...Rf8 ve ...Kf8 gibi hamlelerle güvenliğini düşün."
+  },
+  "vienna-govde": {
+   "fikir": "Viyana: ilk hamlelerde sakin, ama f4 hazırlığı var.",
+   "neden": "2.Nc3 e4'ü korur ve d5 karesine bakar; f-piyonu serbest kalır.",
+   "dikkat": "Siyah ...Nf6 ile e4'e saldırırsa f4 gambiti gelir; 2...Nc6 derse Bc4 ile İtalyan benzeri gelişim."
+  },
+  "vienna-gambit": {
+   "fikir": "Viyana Gambiti: f4 ile e5'e saldırırsın; Siyah'ın en iyisi ...d5 ile karşı vuruş.",
+   "neden": "fxe5 sonrası e5 piyonu Siyah'ın atını rahatsız eder; Nf3, d4 ve Bd3 ile merkez ve f-hattı senindir.",
+   "dikkat": "Oyun eşittir; aceleci şah saldırısı yerine gelişimi tamamla."
+  },
+  "vienna-exf4": {
+   "fikir": "Siyah f4 piyonunu alır; sen e5 ile atı kovalarsın.",
+   "neden": "At g8'e döner, Siyah zaman kaybeder. Nf3 ve d4 ile merkez kurulur, f4 piyonu sonra geri alınır.",
+   "dikkat": "Siyah ...d6 ile merkezi sorgular; Qe2 ya da Bb5+ ile baskıyı sürdür."
+  },
+  "vienna-exf4-nc6": {
+   "fikir": "Tuzak: Siyah atı geri çekmek yerine ...Nc6 oynar.",
+   "neden": "e5 piyonu f6'daki atı alır; Siyah bir taş eksik kalır.",
+   "dikkat": "Atı aldıktan sonra Nf3 ile geliş, Siyah'ın f4 piyonuna dikkat et."
+  },
+  "vienna-nc6trap": {
+   "fikir": "Tuzak: 3...Nc6? sonrası fxe5 ile atlar kovalanır.",
+   "neden": "d4 ve e5 ile iki at da geri sıralara itilir; merkez tamamen senin.",
+   "dikkat": "Merkezi kurduktan sonra Nf3 ve Bd3 ile geliş; Siyah'ın ...d6 karşı vuruşuna hazır ol."
+  },
+  "vienna-d6": {
+   "fikir": "Siyah sağlam ama pasif ...d6 oynar.",
+   "neden": "Nf3 ve d4 ile merkezi aç, veziri d4'te merkeze getir.",
+   "dikkat": "Vezir merkezde saldırıya açıktır; ...Nc6 gelince c4'e çek."
+  },
+  "vienna-nc6": {
+   "fikir": "2...Nc6'ya İtalyan'a benzer gelişim: Bc4, d3, Nge2.",
+   "neden": "At e2'den geliştiği için f-piyonu serbest kalır; rok sonrası f4 ile saldırı.",
+   "dikkat": "...Na5 ile fil değiştirilmek istenir; fili kaybetmekten korkma, yapı sağlam."
+  },
+  "vienna-bb4": {
+   "fikir": "Siyah ...Bb4 ile atı bağlar; sen 4.Qh5 ile f7 ve e5'e çifte saldırırsın.",
+   "neden": "Tek iyi savunma 4...Qe7; ardından Nd5 vezire ve c7'ye saldırır. Vezirler değişir, iki fil sende kalır.",
+   "dikkat": "4...Nf6?? Qxf7# mattır; 5...g6? de taş kaybettirir."
+  },
+  "vienna-bb4-nf6": {
+   "fikir": "Tuzak: Siyah vezire saldırır ama f7'yi unutur.",
+   "neden": "Bc4 ve Qh5 birlikte f7'ye bakar: Qxf7#.",
+   "dikkat": "Siyah ...Qe7 ya da ...g6 oynarsa mat yok; diğer hatlara bak."
+  },
+  "vienna-bb4-g6": {
+   "fikir": "Tuzak: ...g6 veziri kovalar ama d5'teki at hâlâ e7'deki vezire saldırıyor.",
+   "neden": "Qf3 ile vezir çekilir ve f7'ye döner; Siyah hem veziri hem f7'yi savunamaz.",
+   "dikkat": "Hemen Nxe7 değil: önce Qf3, sonra tehditleri topla."
+  },
+  "vienna-bc5": {
+   "fikir": "Simetrik gelişim: İtalyan'a benzer sakin yapı.",
+   "neden": "d3 ve Nf3 ile sağlam kurulum; istersen 4.Qg4!? ile g7'ye saldır.",
+   "dikkat": "Siyah ...Nxe4 çatal hilesi yapamasın diye e4'ü korumayı unutma."
+  },
+  "vienna-2bc5": {
+   "fikir": "Siyah fili erken çıkarır; sen Na4 ile iki fili alırsın.",
+   "neden": "Fil değişince Siyah'ın c-piyonları ikilenir, iki fil uzun vadede avantajdır.",
+   "dikkat": "At a4'te kenarda kalır; fili aldıktan sonra merkeze dön."
+  },
+  "sg-govde": {
+   "fikir": "İskoç Gambiti: piyonu geri almak yerine fili f7'ye çevirirsin.",
+   "neden": "Gelişim hızı kazanırsın; d4 piyonu çoğu zaman sonra geri alınır.",
+   "dikkat": "Siyah'ın 4. hamlesine göre plan değişir: ...Bc5, ...Nf6, ...Bb4+, ...Be7."
+  },
+  "sg-bc5": {
+   "fikir": "Siyah fille d4'ü korur; sen c3 ile İtalyan'a benzer merkez kurarsın.",
+   "neden": "e5 ile atı kovala, cxd4 ile merkez piyonunu geri al, Nc3 ile e4'teki ata baskı yap.",
+   "dikkat": "Siyah ...d5 ve ...Ne4 ile aktif; e4'teki atı rahat bırakma."
+  },
+  "sg-ng5": {
+   "fikir": "Keskin yol: Ng5 ile f7'ye saldırırsın.",
+   "neden": "Nh6'dan sonra Nxf7, Bxf7+ ve Qh5+ ile c5'teki fili alırsın; materyal eşit, Siyah'ın şahı açık.",
+   "dikkat": "Sıra çok önemli; bir hamleyi atlarsan taş kaybedersin."
+  },
+  "sg-ng5-nf6": {
+   "fikir": "Tuzak: Siyah doğal ...Nf6 oynar ve f7'yi savunmaz.",
+   "neden": "Nxf7 vezir ve kaleye çatal yapar; kale alınır.",
+   "dikkat": "Siyah ...Qxe4+ ile karşı saldırır; şahı f1'e çek ve sakin kal."
+  },
+  "sg-nf6": {
+   "fikir": "Siyah ...Nf6 ile e4'e saldırır; sen e5 ile kovalarsın.",
+   "neden": "Siyah ...d5 ile karşı vurur; Bb5 ile c6'daki atı bağlar, Nxd4 ile piyonu geri alırsın.",
+   "dikkat": "Bu hat İki At Savunması'nın bir versiyonudur; eşit ve sağlam."
+  },
+  "sg-oo": {
+   "fikir": "Gambit ruhu: e4'ü bırakıp rok yaparsın.",
+   "neden": "Re1 bağlaması, Bxd5 fedası ve Nc3 ile vezire tempo kazanırsın; taş geri gelir.",
+   "dikkat": "Siyah'ın veziri merkezde aktif; vezire tempoyla saldırmaya devam et."
+  },
+  "sg-maxlange": {
+   "fikir": "Max Lange Saldırısı: e5 ve exf6 ile keskin bir oyun.",
+   "neden": "Siyah fili alır, sen Re1+ ve fxg7 ile kaleye saldırırsın.",
+   "dikkat": "Klasik 9.Ng5 yerine motor 9.fxg7'yi tercih ediyor; bu hattı öyle çalış."
+  },
+  "sg-bb4": {
+   "fikir": "Siyah şah çeker; c3 ile piyon verirsin.",
+   "neden": "bxc3 sonrası açık hatlar ve merkez; Qb3 ile f7'ye baskı.",
+   "dikkat": "İki piyon eksik kalmamak için hamle sırasını kontrol et; motor eşit görüyor."
+  },
+  "sg-be7": {
+   "fikir": "Siyah pasif ...Be7 oynar; sen Nxd4 ile piyonu geri alırsın.",
+   "neden": "Atları değiştirip e5 ile merkezi açarsın; Siyah'ın piyonları zayıflar.",
+   "dikkat": "Siyah ...d5 ile merkezi kapatmaya çalışabilir; Bf4 ile e5'i destekle."
+  },
+  "sc-govde": {
+   "fikir": "İskoç: merkezi hemen aç, piyonu atla geri al.",
+   "neden": "Açık merkez hızlı gelişimi ödüllendirir; d4'teki at güçlüdür.",
+   "dikkat": "d4'teki at saldırı altında kalabilir (...Bc5, ...Qh4)."
+  },
+  "sc-nf6": {
+   "fikir": "Mieses Varyantı: atları değiştirip e5 ile Siyah'ın atını kovalarsın.",
+   "neden": "Siyah'ın c-piyonları zayıflar, e5 piyonu alan kazandırır; c4 ile d5'teki at kovalanır.",
+   "dikkat": "e5 piyonu hedeftir; Qe2 ile koru, b3 ile c4'ü destekle."
+  },
+  "sc-bc5": {
+   "fikir": "Siyah d4'teki ata saldırır; Nxc6 sonrası ...Qf6 ile f2'ye mat tehdidi gelir.",
+   "neden": "Qf3 ile matı önler, vezir değişimini teklif edersin; sonra Nc3 ve Be3 ile sağlam gelişim.",
+   "dikkat": "f2 karesini hep kontrol et; ...Qf6 ve ...Bc5 birlikte tehlikeli."
+  },
+  "sc-qh4": {
+   "fikir": "Steinitz: Siyah vezirle e4'e saldırır.",
+   "neden": "5.Nc3 ile piyonu verip gelişirsin; Nb5 ile c7'yi tehdit eder, Siyah'ın şahını merkezde tutarsın.",
+   "dikkat": "Vezir erken çıktığı için ona tempoyla saldır; şahın da güvende olsun."
+  },
+  "sc-nxd4": {
+   "fikir": "Siyah atları değiştirir; vezirin merkeze gelir.",
+   "neden": "...Qf6 ile vezir değişimi istenir; Qc4 ile kaç, gelişimi tamamla.",
+   "dikkat": "Vezir değişirse avantaj azalır; Qc4, Be2, Nc3 ile devam et."
+  },
+  "sc-bb4": {
+   "fikir": "Siyah şah çeker; c3 ile fili kovalarsın.",
+   "neden": "Atları değiştirip Nd2 ve b4 ile alan kazanırsın.",
+   "dikkat": "6.Be3 daha güçlü; ama bu hat da sağlam."
+  },
+  "lon-govde": {
+   "fikir": "London Sistemi: her savunmaya karşı aynı kurulum.",
+   "neden": "Bf4, e3, c3, Nd2, Ngf3, Bd3: az ezber, sağlam yapı.",
+   "dikkat": "Siyah'ın 1. hamlesine göre küçük farklar var: 1...d5, 1...Nf6, 1...e5."
+  },
+  "lon-d5": {
+   "fikir": "Klasik London yapısı: simetrik merkez.",
+   "neden": "Fil f4'te piyon zincirinin dışında; ...Bd6'ya Bg3 ile cevap verirsin.",
+   "dikkat": "Bu açılışta sabır gerekir; Ne5 ve Qe2 ile orta oyuna geç."
+  },
+  "lon-c5": {
+   "fikir": "Siyah ...c5 ile merkeze vurur.",
+   "neden": "c3 ile d4'ü sağlamlaştır, Nbd2 ve Nf3 ile geliş.",
+   "dikkat": "...Qb6 ile b2'ye saldırı gelirse 4.Nc3 tuzağını hatırla."
+  },
+  "lon-qb6": {
+   "fikir": "Siyah ...Qb6 ile b2'ye saldırır; sen piyonu korumak yerine Nc3 oynarsın.",
+   "neden": "Qxb2 alınırsa Nxd5 ile kazanırsın; alınmazsa Nb5 ile c7'yi tehdit edersin.",
+   "dikkat": "Nb5'teki at güçlüdür; c3 ve a4 ile destekle."
+  },
+  "lon-qxb2": {
+   "fikir": "Tuzak: Siyah b2'yi kapar, vezir oyun dışına çıkar.",
+   "neden": "Nxd5 ile Nc7+ tehdidi doğar; Rb1, Bb5+ ve Nc7+ ile kale kazanılır.",
+   "dikkat": "Hamle sırasına dikkat: önce Nxd5, sonra Rb1 ile veziri kovala."
+  },
+  "lon-nf6c5": {
+   "fikir": "Siyah ...Nf6 ve ...c5 ile esnek kurar.",
+   "neden": "c3 piramidi, Nd2, Ngf3, Bg3, Bd3: London'ın tam kurulumu.",
+   "dikkat": "...Qb6 gelirse b2 piyonunu düşün; Qb3 ya da Qc2 ile cevap ver."
+  },
+  "lon-nf6": {
+   "fikir": "1...Nf6'ya da aynı kurulum: Bf4, e3, c3.",
+   "neden": "Yapı aynı kalır; Siyah ...d5 ve ...c5 ile benzer pozisyonlara döner.",
+   "dikkat": "Siyah ...g6 ile Kral Hint kurarsa planı biraz değiştir (alt hat)."
+  },
+  "lon-kid": {
+   "fikir": "Siyah Kral Hint kurulumu yapar.",
+   "neden": "h3 ile filin h2 kaçış karesini hazırla; Nf3, Be2 ve rok ile sağlam kal.",
+   "dikkat": "Siyah ...e5 ile merkezi açmaya çalışır; e5'e karşı hazırlıklı ol."
+  },
+  "lon-englund": {
+   "fikir": "Englund Gambiti: Siyah 1...e5 ile şüpheli bir piyon fedası yapar.",
+   "neden": "Piyonu al ve koru. ...Qb4+ çifte saldırısına 5.Bd2 doğru cevap; Siyah b2'yi alırsa 6.Nc3 ile gelişimde büyük fark doğar.",
+   "dikkat": "6.Bc3?? Bb4! mattır, 5.Nbd2?? fili verir. Bu iki hamleyi asla oynama."
+  },
+  "lon-englund-qa3": {
+   "fikir": "Tuzak: Siyah veziri a3'e çeker, c7 korumasız kalır.",
+   "neden": "Nb5 hem a3'teki vezire hem c7'ye saldırır; Nxc7+ ile kale gelir.",
+   "dikkat": "Önce vezire tempo, sonra çatal; sırayı karıştırma."
+  },
+  "lon-englund-bc3": {
+   "fikir": "Kaçınılacak: 6.Bc3?? Englund'un ünlü tuzağı.",
+   "neden": "...Bb4 filini bağlar; vezir araya girince ...Bxc3 ve ...Qc1# gelir.",
+   "dikkat": "Bu pozisyonda doğrusu 6.Nc3!"
+  },
+  "lon-englund-nbd2": {
+   "fikir": "Kaçınılacak: 5.Nbd2?? fili korumasız bırakır.",
+   "neden": "...Qxf4 ile fil gider.",
+   "dikkat": "Doğrusu 5.Bd2 ile araya fil."
+  },
+  "evans-bc5-dxc3": {
+   "fikir": "Tuzak: Siyah ikinci piyonu da alır (rakibin iamtaylor'ın oynadığı hat).",
+   "neden": "Bxf7+ ile şahı yerinden oynat, Qd5+ ile c5'teki file çatal yap, sonra Qxc3 ile piyonu geri al.",
+   "dikkat": "Siyah'ın şahı rok yapamaz; gelişimi tamamlayıp merkez hatlarını aç."
   }
  }
 }
